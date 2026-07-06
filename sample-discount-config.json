@@ -1,0 +1,37 @@
+[
+  {
+    "minOccupancy": 3,
+    "discountPercent": 5
+  },
+  {
+    "maxOccupancy": 4,
+    "discountPercent": 5
+  },
+  {
+    "minOccupancy": 2,
+    "maxOccupancy": 8,
+    "discountPercent": 7
+  },
+  {
+    "daysBeforeDepartureToApplyDiscount": 90,
+    "discountPercent": 8
+  },
+  {
+    "daysBeforeDepartureToApplyDiscount": 30,
+    "discountPercent": 12
+  },
+  {
+    "eligibleDepartureCodes": ["EG1_1DEC2025", "JP2_23DEC2025", "NZ1_22DEC2025"],
+    "discountPercent": 10
+  },
+  {
+    "eligibleDepartureCodes": ["PE1_6DEC2025", "IC1_7DEC2025"],
+    "discountPercent": 6
+  },
+  {
+    "minOccupancy": 5,
+    "daysBeforeDepartureToApplyDiscount": 60,
+    "eligibleDepartureCodes": ["EG1_15APR2026", "TH1_17APR2026"],
+    "discountPercent": 10
+  }
+]

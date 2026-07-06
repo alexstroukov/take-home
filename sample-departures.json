@@ -1,0 +1,5002 @@
+[
+  {
+    "tourCode": "VI1",
+    "departureCode": "VI1_1DEC2025",
+    "departureStartDate": "2025-12-01",
+    "departureEndDate": "2025-12-16",
+    "originalPrice": 3288,
+    "discountedPrice": 3288,
+    "capacity": 12,
+    "occupancy": 6
+  },
+  {
+    "tourCode": "EG1",
+    "departureCode": "EG1_1DEC2025",
+    "departureStartDate": "2025-12-01",
+    "departureEndDate": "2025-12-16",
+    "originalPrice": 3750,
+    "discountedPrice": 3750,
+    "capacity": 13,
+    "occupancy": 4
+  },
+  {
+    "tourCode": "KE1",
+    "departureCode": "KE1_1DEC2025",
+    "departureStartDate": "2025-12-01",
+    "departureEndDate": "2025-12-15",
+    "originalPrice": 3735,
+    "discountedPrice": 3735,
+    "capacity": 14,
+    "occupancy": 7
+  },
+  {
+    "tourCode": "SA1",
+    "departureCode": "SA1_1DEC2025",
+    "departureStartDate": "2025-12-01",
+    "departureEndDate": "2025-12-16",
+    "originalPrice": 3653,
+    "discountedPrice": 3653,
+    "capacity": 12,
+    "occupancy": 0
+  },
+  {
+    "tourCode": "AR1",
+    "departureCode": "AR1_2DEC2025",
+    "departureStartDate": "2025-12-02",
+    "departureEndDate": "2025-12-16",
+    "originalPrice": 3025,
+    "discountedPrice": 3025,
+    "capacity": 14,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "GR1",
+    "departureCode": "GR1_2DEC2025",
+    "departureStartDate": "2025-12-02",
+    "departureEndDate": "2025-12-15",
+    "originalPrice": 3368,
+    "discountedPrice": 3368,
+    "capacity": 11,
+    "occupancy": 4
+  },
+  {
+    "tourCode": "VI1",
+    "departureCode": "VI1_2DEC2025",
+    "departureStartDate": "2025-12-02",
+    "departureEndDate": "2025-12-16",
+    "originalPrice": 2556,
+    "discountedPrice": 2556,
+    "capacity": 10,
+    "occupancy": 4
+  },
+  {
+    "tourCode": "GR1",
+    "departureCode": "GR1_4DEC2025",
+    "departureStartDate": "2025-12-04",
+    "departureEndDate": "2025-12-18",
+    "originalPrice": 3705,
+    "discountedPrice": 3705,
+    "capacity": 14,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "PE1",
+    "departureCode": "PE1_6DEC2025",
+    "departureStartDate": "2025-12-06",
+    "departureEndDate": "2025-12-20",
+    "originalPrice": 3078,
+    "discountedPrice": 3078,
+    "capacity": 13,
+    "occupancy": 4
+  },
+  {
+    "tourCode": "KE1",
+    "departureCode": "KE1_6DEC2025",
+    "departureStartDate": "2025-12-06",
+    "departureEndDate": "2025-12-20",
+    "originalPrice": 3479,
+    "discountedPrice": 3479,
+    "capacity": 11,
+    "occupancy": 4
+  },
+  {
+    "tourCode": "VI1",
+    "departureCode": "VI1_6DEC2025",
+    "departureStartDate": "2025-12-06",
+    "departureEndDate": "2025-12-21",
+    "originalPrice": 3224,
+    "discountedPrice": 3224,
+    "capacity": 10,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "EG1",
+    "departureCode": "EG1_7DEC2025",
+    "departureStartDate": "2025-12-07",
+    "departureEndDate": "2025-12-22",
+    "originalPrice": 3597,
+    "discountedPrice": 3597,
+    "capacity": 13,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "IC1",
+    "departureCode": "IC1_7DEC2025",
+    "departureStartDate": "2025-12-07",
+    "departureEndDate": "2025-12-20",
+    "originalPrice": 3228,
+    "discountedPrice": 3228,
+    "capacity": 11,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "SA1",
+    "departureCode": "SA1_8DEC2025",
+    "departureStartDate": "2025-12-08",
+    "departureEndDate": "2025-12-21",
+    "originalPrice": 3502,
+    "discountedPrice": 3502,
+    "capacity": 10,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "CR1",
+    "departureCode": "CR1_8DEC2025",
+    "departureStartDate": "2025-12-08",
+    "departureEndDate": "2025-12-21",
+    "originalPrice": 3663,
+    "discountedPrice": 3663,
+    "capacity": 11,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "MX1",
+    "departureCode": "MX1_9DEC2025",
+    "departureStartDate": "2025-12-09",
+    "departureEndDate": "2025-12-24",
+    "originalPrice": 3423,
+    "discountedPrice": 3423,
+    "capacity": 14,
+    "occupancy": 4
+  },
+  {
+    "tourCode": "MX1",
+    "departureCode": "MX1_9DEC2025",
+    "departureStartDate": "2025-12-09",
+    "departureEndDate": "2025-12-24",
+    "originalPrice": 3305,
+    "discountedPrice": 3305,
+    "capacity": 14,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "CO1",
+    "departureCode": "CO1_10DEC2025",
+    "departureStartDate": "2025-12-10",
+    "departureEndDate": "2025-12-23",
+    "originalPrice": 2647,
+    "discountedPrice": 2647,
+    "capacity": 14,
+    "occupancy": 10
+  },
+  {
+    "tourCode": "VI1",
+    "departureCode": "VI1_10DEC2025",
+    "departureStartDate": "2025-12-10",
+    "departureEndDate": "2025-12-23",
+    "originalPrice": 3183,
+    "discountedPrice": 3183,
+    "capacity": 13,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "AR1",
+    "departureCode": "AR1_10DEC2025",
+    "departureStartDate": "2025-12-10",
+    "departureEndDate": "2025-12-25",
+    "originalPrice": 2674,
+    "discountedPrice": 2674,
+    "capacity": 10,
+    "occupancy": 10
+  },
+  {
+    "tourCode": "NZ1",
+    "departureCode": "NZ1_10DEC2025",
+    "departureStartDate": "2025-12-10",
+    "departureEndDate": "2025-12-25",
+    "originalPrice": 2805,
+    "discountedPrice": 2805,
+    "capacity": 10,
+    "occupancy": 4
+  },
+  {
+    "tourCode": "CR1",
+    "departureCode": "CR1_12DEC2025",
+    "departureStartDate": "2025-12-12",
+    "departureEndDate": "2025-12-26",
+    "originalPrice": 3625,
+    "discountedPrice": 3625,
+    "capacity": 11,
+    "occupancy": 0
+  },
+  {
+    "tourCode": "EG1",
+    "departureCode": "EG1_13DEC2025",
+    "departureStartDate": "2025-12-13",
+    "departureEndDate": "2025-12-27",
+    "originalPrice": 2787,
+    "discountedPrice": 2787,
+    "capacity": 14,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "CO1",
+    "departureCode": "CO1_15DEC2025",
+    "departureStartDate": "2025-12-15",
+    "departureEndDate": "2025-12-29",
+    "originalPrice": 3279,
+    "discountedPrice": 3279,
+    "capacity": 12,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "CO1",
+    "departureCode": "CO1_15DEC2025",
+    "departureStartDate": "2025-12-15",
+    "departureEndDate": "2025-12-30",
+    "originalPrice": 3220,
+    "discountedPrice": 3220,
+    "capacity": 11,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "PE1",
+    "departureCode": "PE1_17DEC2025",
+    "departureStartDate": "2025-12-17",
+    "departureEndDate": "2026-01-01",
+    "originalPrice": 2512,
+    "discountedPrice": 2512,
+    "capacity": 14,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "CR1",
+    "departureCode": "CR1_18DEC2025",
+    "departureStartDate": "2025-12-18",
+    "departureEndDate": "2025-12-31",
+    "originalPrice": 3622,
+    "discountedPrice": 3622,
+    "capacity": 10,
+    "occupancy": 1
+  },
+  {
+    "tourCode": "PE1",
+    "departureCode": "PE1_19DEC2025",
+    "departureStartDate": "2025-12-19",
+    "departureEndDate": "2026-01-03",
+    "originalPrice": 3731,
+    "discountedPrice": 3731,
+    "capacity": 14,
+    "occupancy": 0
+  },
+  {
+    "tourCode": "EG1",
+    "departureCode": "EG1_20DEC2025",
+    "departureStartDate": "2025-12-20",
+    "departureEndDate": "2026-01-03",
+    "originalPrice": 3510,
+    "discountedPrice": 3510,
+    "capacity": 13,
+    "occupancy": 7
+  },
+  {
+    "tourCode": "SA1",
+    "departureCode": "SA1_20DEC2025",
+    "departureStartDate": "2025-12-20",
+    "departureEndDate": "2026-01-02",
+    "originalPrice": 2511,
+    "discountedPrice": 2511,
+    "capacity": 10,
+    "occupancy": 6
+  },
+  {
+    "tourCode": "AR1",
+    "departureCode": "AR1_21DEC2025",
+    "departureStartDate": "2025-12-21",
+    "departureEndDate": "2026-01-05",
+    "originalPrice": 3694,
+    "discountedPrice": 3694,
+    "capacity": 11,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "IC1",
+    "departureCode": "IC1_21DEC2025",
+    "departureStartDate": "2025-12-21",
+    "departureEndDate": "2026-01-03",
+    "originalPrice": 2767,
+    "discountedPrice": 2767,
+    "capacity": 14,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "NZ1",
+    "departureCode": "NZ1_22DEC2025",
+    "departureStartDate": "2025-12-22",
+    "departureEndDate": "2026-01-04",
+    "originalPrice": 3263,
+    "discountedPrice": 3263,
+    "capacity": 10,
+    "occupancy": 3
+  },
+  {
+    "tourCode": "SA1",
+    "departureCode": "SA1_22DEC2025",
+    "departureStartDate": "2025-12-22",
+    "departureEndDate": "2026-01-05",
+    "originalPrice": 3389,
+    "discountedPrice": 3389,
+    "capacity": 11,
+    "occupancy": 4
+  },
+  {
+    "tourCode": "JP2",
+    "departureCode": "JP2_23DEC2025",
+    "departureStartDate": "2025-12-23",
+    "departureEndDate": "2026-01-06",
+    "originalPrice": 2883,
+    "discountedPrice": 2883,
+    "capacity": 12,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "PE1",
+    "departureCode": "PE1_24DEC2025",
+    "departureStartDate": "2025-12-24",
+    "departureEndDate": "2026-01-08",
+    "originalPrice": 3229,
+    "discountedPrice": 3229,
+    "capacity": 14,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "VI1",
+    "departureCode": "VI1_24DEC2025",
+    "departureStartDate": "2025-12-24",
+    "departureEndDate": "2026-01-06",
+    "originalPrice": 3162,
+    "discountedPrice": 3162,
+    "capacity": 10,
+    "occupancy": 1
+  },
+  {
+    "tourCode": "MX1",
+    "departureCode": "MX1_25DEC2025",
+    "departureStartDate": "2025-12-25",
+    "departureEndDate": "2026-01-09",
+    "originalPrice": 3207,
+    "discountedPrice": 3207,
+    "capacity": 14,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "JP2",
+    "departureCode": "JP2_27DEC2025",
+    "departureStartDate": "2025-12-27",
+    "departureEndDate": "2026-01-09",
+    "originalPrice": 3628,
+    "discountedPrice": 3628,
+    "capacity": 12,
+    "occupancy": 0
+  },
+  {
+    "tourCode": "SA1",
+    "departureCode": "SA1_27DEC2025",
+    "departureStartDate": "2025-12-27",
+    "departureEndDate": "2026-01-09",
+    "originalPrice": 3086,
+    "discountedPrice": 3086,
+    "capacity": 10,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "GR1",
+    "departureCode": "GR1_27DEC2025",
+    "departureStartDate": "2025-12-27",
+    "departureEndDate": "2026-01-11",
+    "originalPrice": 2923,
+    "discountedPrice": 2923,
+    "capacity": 11,
+    "occupancy": 0
+  },
+  {
+    "tourCode": "JP2",
+    "departureCode": "JP2_27DEC2025",
+    "departureStartDate": "2025-12-27",
+    "departureEndDate": "2026-01-10",
+    "originalPrice": 2829,
+    "discountedPrice": 2829,
+    "capacity": 12,
+    "occupancy": 7
+  },
+  {
+    "tourCode": "CR1",
+    "departureCode": "CR1_27DEC2025",
+    "departureStartDate": "2025-12-27",
+    "departureEndDate": "2026-01-11",
+    "originalPrice": 2870,
+    "discountedPrice": 2870,
+    "capacity": 11,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "EG1",
+    "departureCode": "EG1_30DEC2025",
+    "departureStartDate": "2025-12-30",
+    "departureEndDate": "2026-01-12",
+    "originalPrice": 3218,
+    "discountedPrice": 3218,
+    "capacity": 10,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "JP2",
+    "departureCode": "JP2_31DEC2025",
+    "departureStartDate": "2025-12-31",
+    "departureEndDate": "2026-01-15",
+    "originalPrice": 3023,
+    "discountedPrice": 3023,
+    "capacity": 10,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "TH1",
+    "departureCode": "TH1_31DEC2025",
+    "departureStartDate": "2025-12-31",
+    "departureEndDate": "2026-01-14",
+    "originalPrice": 2550,
+    "discountedPrice": 2550,
+    "capacity": 11,
+    "occupancy": 1
+  },
+  {
+    "tourCode": "NZ1",
+    "departureCode": "NZ1_31DEC2025",
+    "departureStartDate": "2025-12-31",
+    "departureEndDate": "2026-01-13",
+    "originalPrice": 3121,
+    "discountedPrice": 3121,
+    "capacity": 10,
+    "occupancy": 1
+  },
+  {
+    "tourCode": "SA1",
+    "departureCode": "SA1_31DEC2025",
+    "departureStartDate": "2025-12-31",
+    "departureEndDate": "2026-01-14",
+    "originalPrice": 3736,
+    "discountedPrice": 3736,
+    "capacity": 13,
+    "occupancy": 1
+  },
+  {
+    "tourCode": "VI1",
+    "departureCode": "VI1_2JAN2026",
+    "departureStartDate": "2026-01-02",
+    "departureEndDate": "2026-01-17",
+    "originalPrice": 3514,
+    "discountedPrice": 3514,
+    "capacity": 12,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "IN1",
+    "departureCode": "IN1_2JAN2026",
+    "departureStartDate": "2026-01-02",
+    "departureEndDate": "2026-01-15",
+    "originalPrice": 3243,
+    "discountedPrice": 3243,
+    "capacity": 14,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "PE1",
+    "departureCode": "PE1_3JAN2026",
+    "departureStartDate": "2026-01-03",
+    "departureEndDate": "2026-01-18",
+    "originalPrice": 3625,
+    "discountedPrice": 3625,
+    "capacity": 10,
+    "occupancy": 7
+  },
+  {
+    "tourCode": "IN1",
+    "departureCode": "IN1_3JAN2026",
+    "departureStartDate": "2026-01-03",
+    "departureEndDate": "2026-01-16",
+    "originalPrice": 2831,
+    "discountedPrice": 2831,
+    "capacity": 11,
+    "occupancy": 4
+  },
+  {
+    "tourCode": "KE1",
+    "departureCode": "KE1_3JAN2026",
+    "departureStartDate": "2026-01-03",
+    "departureEndDate": "2026-01-16",
+    "originalPrice": 3174,
+    "discountedPrice": 3174,
+    "capacity": 14,
+    "occupancy": 5
+  },
+  {
+    "tourCode": "NZ1",
+    "departureCode": "NZ1_3JAN2026",
+    "departureStartDate": "2026-01-03",
+    "departureEndDate": "2026-01-16",
+    "originalPrice": 2763,
+    "discountedPrice": 2763,
+    "capacity": 11,
+    "occupancy": 4
+  },
+  {
+    "tourCode": "IC1",
+    "departureCode": "IC1_4JAN2026",
+    "departureStartDate": "2026-01-04",
+    "departureEndDate": "2026-01-19",
+    "originalPrice": 3752,
+    "discountedPrice": 3752,
+    "capacity": 11,
+    "occupancy": 1
+  },
+  {
+    "tourCode": "IC1",
+    "departureCode": "IC1_4JAN2026",
+    "departureStartDate": "2026-01-04",
+    "departureEndDate": "2026-01-17",
+    "originalPrice": 3456,
+    "discountedPrice": 3456,
+    "capacity": 13,
+    "occupancy": 3
+  },
+  {
+    "tourCode": "KE1",
+    "departureCode": "KE1_4JAN2026",
+    "departureStartDate": "2026-01-04",
+    "departureEndDate": "2026-01-17",
+    "originalPrice": 3699,
+    "discountedPrice": 3699,
+    "capacity": 14,
+    "occupancy": 6
+  },
+  {
+    "tourCode": "NZ1",
+    "departureCode": "NZ1_5JAN2026",
+    "departureStartDate": "2026-01-05",
+    "departureEndDate": "2026-01-19",
+    "originalPrice": 3669,
+    "discountedPrice": 3669,
+    "capacity": 12,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "SA1",
+    "departureCode": "SA1_5JAN2026",
+    "departureStartDate": "2026-01-05",
+    "departureEndDate": "2026-01-19",
+    "originalPrice": 2980,
+    "discountedPrice": 2980,
+    "capacity": 12,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "JP2",
+    "departureCode": "JP2_5JAN2026",
+    "departureStartDate": "2026-01-05",
+    "departureEndDate": "2026-01-18",
+    "originalPrice": 2960,
+    "discountedPrice": 2960,
+    "capacity": 14,
+    "occupancy": 0
+  },
+  {
+    "tourCode": "IC1",
+    "departureCode": "IC1_6JAN2026",
+    "departureStartDate": "2026-01-06",
+    "departureEndDate": "2026-01-21",
+    "originalPrice": 2884,
+    "discountedPrice": 2884,
+    "capacity": 12,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "SA1",
+    "departureCode": "SA1_6JAN2026",
+    "departureStartDate": "2026-01-06",
+    "departureEndDate": "2026-01-19",
+    "originalPrice": 3498,
+    "discountedPrice": 3498,
+    "capacity": 12,
+    "occupancy": 6
+  },
+  {
+    "tourCode": "KE1",
+    "departureCode": "KE1_7JAN2026",
+    "departureStartDate": "2026-01-07",
+    "departureEndDate": "2026-01-22",
+    "originalPrice": 3179,
+    "discountedPrice": 3179,
+    "capacity": 13,
+    "occupancy": 3
+  },
+  {
+    "tourCode": "IN1",
+    "departureCode": "IN1_9JAN2026",
+    "departureStartDate": "2026-01-09",
+    "departureEndDate": "2026-01-22",
+    "originalPrice": 2520,
+    "discountedPrice": 2520,
+    "capacity": 11,
+    "occupancy": 7
+  },
+  {
+    "tourCode": "AR1",
+    "departureCode": "AR1_9JAN2026",
+    "departureStartDate": "2026-01-09",
+    "departureEndDate": "2026-01-22",
+    "originalPrice": 2561,
+    "discountedPrice": 2561,
+    "capacity": 10,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "IN1",
+    "departureCode": "IN1_9JAN2026",
+    "departureStartDate": "2026-01-09",
+    "departureEndDate": "2026-01-24",
+    "originalPrice": 3278,
+    "discountedPrice": 3278,
+    "capacity": 13,
+    "occupancy": 3
+  },
+  {
+    "tourCode": "CO1",
+    "departureCode": "CO1_10JAN2026",
+    "departureStartDate": "2026-01-10",
+    "departureEndDate": "2026-01-23",
+    "originalPrice": 3647,
+    "discountedPrice": 3647,
+    "capacity": 11,
+    "occupancy": 0
+  },
+  {
+    "tourCode": "CR1",
+    "departureCode": "CR1_11JAN2026",
+    "departureStartDate": "2026-01-11",
+    "departureEndDate": "2026-01-25",
+    "originalPrice": 2535,
+    "discountedPrice": 2535,
+    "capacity": 14,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "AR1",
+    "departureCode": "AR1_12JAN2026",
+    "departureStartDate": "2026-01-12",
+    "departureEndDate": "2026-01-25",
+    "originalPrice": 3041,
+    "discountedPrice": 3041,
+    "capacity": 11,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "AR1",
+    "departureCode": "AR1_13JAN2026",
+    "departureStartDate": "2026-01-13",
+    "departureEndDate": "2026-01-26",
+    "originalPrice": 2576,
+    "discountedPrice": 2576,
+    "capacity": 11,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "CO1",
+    "departureCode": "CO1_13JAN2026",
+    "departureStartDate": "2026-01-13",
+    "departureEndDate": "2026-01-26",
+    "originalPrice": 2851,
+    "discountedPrice": 2851,
+    "capacity": 14,
+    "occupancy": 1
+  },
+  {
+    "tourCode": "PE1",
+    "departureCode": "PE1_13JAN2026",
+    "departureStartDate": "2026-01-13",
+    "departureEndDate": "2026-01-28",
+    "originalPrice": 3385,
+    "discountedPrice": 3385,
+    "capacity": 11,
+    "occupancy": 10
+  },
+  {
+    "tourCode": "VI1",
+    "departureCode": "VI1_15JAN2026",
+    "departureStartDate": "2026-01-15",
+    "departureEndDate": "2026-01-29",
+    "originalPrice": 3353,
+    "discountedPrice": 3353,
+    "capacity": 10,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "CR1",
+    "departureCode": "CR1_16JAN2026",
+    "departureStartDate": "2026-01-16",
+    "departureEndDate": "2026-01-31",
+    "originalPrice": 2795,
+    "discountedPrice": 2795,
+    "capacity": 10,
+    "occupancy": 1
+  },
+  {
+    "tourCode": "CR1",
+    "departureCode": "CR1_17JAN2026",
+    "departureStartDate": "2026-01-17",
+    "departureEndDate": "2026-02-01",
+    "originalPrice": 3452,
+    "discountedPrice": 3452,
+    "capacity": 11,
+    "occupancy": 6
+  },
+  {
+    "tourCode": "AR1",
+    "departureCode": "AR1_17JAN2026",
+    "departureStartDate": "2026-01-17",
+    "departureEndDate": "2026-01-31",
+    "originalPrice": 3211,
+    "discountedPrice": 3211,
+    "capacity": 11,
+    "occupancy": 3
+  },
+  {
+    "tourCode": "CO1",
+    "departureCode": "CO1_17JAN2026",
+    "departureStartDate": "2026-01-17",
+    "departureEndDate": "2026-01-30",
+    "originalPrice": 3121,
+    "discountedPrice": 3121,
+    "capacity": 12,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "VI1",
+    "departureCode": "VI1_18JAN2026",
+    "departureStartDate": "2026-01-18",
+    "departureEndDate": "2026-01-31",
+    "originalPrice": 2575,
+    "discountedPrice": 2575,
+    "capacity": 10,
+    "occupancy": 3
+  },
+  {
+    "tourCode": "JP2",
+    "departureCode": "JP2_18JAN2026",
+    "departureStartDate": "2026-01-18",
+    "departureEndDate": "2026-01-31",
+    "originalPrice": 3175,
+    "discountedPrice": 3175,
+    "capacity": 11,
+    "occupancy": 7
+  },
+  {
+    "tourCode": "SA1",
+    "departureCode": "SA1_20JAN2026",
+    "departureStartDate": "2026-01-20",
+    "departureEndDate": "2026-02-04",
+    "originalPrice": 3731,
+    "discountedPrice": 3731,
+    "capacity": 13,
+    "occupancy": 7
+  },
+  {
+    "tourCode": "MX1",
+    "departureCode": "MX1_20JAN2026",
+    "departureStartDate": "2026-01-20",
+    "departureEndDate": "2026-02-03",
+    "originalPrice": 3011,
+    "discountedPrice": 3011,
+    "capacity": 10,
+    "occupancy": 1
+  },
+  {
+    "tourCode": "EG1",
+    "departureCode": "EG1_20JAN2026",
+    "departureStartDate": "2026-01-20",
+    "departureEndDate": "2026-02-03",
+    "originalPrice": 3050,
+    "discountedPrice": 3050,
+    "capacity": 10,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "MX1",
+    "departureCode": "MX1_21JAN2026",
+    "departureStartDate": "2026-01-21",
+    "departureEndDate": "2026-02-05",
+    "originalPrice": 3041,
+    "discountedPrice": 3041,
+    "capacity": 14,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "KE1",
+    "departureCode": "KE1_23JAN2026",
+    "departureStartDate": "2026-01-23",
+    "departureEndDate": "2026-02-06",
+    "originalPrice": 2523,
+    "discountedPrice": 2523,
+    "capacity": 11,
+    "occupancy": 7
+  },
+  {
+    "tourCode": "VI1",
+    "departureCode": "VI1_23JAN2026",
+    "departureStartDate": "2026-01-23",
+    "departureEndDate": "2026-02-06",
+    "originalPrice": 2533,
+    "discountedPrice": 2533,
+    "capacity": 13,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "NZ1",
+    "departureCode": "NZ1_24JAN2026",
+    "departureStartDate": "2026-01-24",
+    "departureEndDate": "2026-02-07",
+    "originalPrice": 2673,
+    "discountedPrice": 2673,
+    "capacity": 11,
+    "occupancy": 6
+  },
+  {
+    "tourCode": "GR1",
+    "departureCode": "GR1_25JAN2026",
+    "departureStartDate": "2026-01-25",
+    "departureEndDate": "2026-02-07",
+    "originalPrice": 3376,
+    "discountedPrice": 3376,
+    "capacity": 14,
+    "occupancy": 3
+  },
+  {
+    "tourCode": "CO1",
+    "departureCode": "CO1_26JAN2026",
+    "departureStartDate": "2026-01-26",
+    "departureEndDate": "2026-02-10",
+    "originalPrice": 3089,
+    "discountedPrice": 3089,
+    "capacity": 13,
+    "occupancy": 1
+  },
+  {
+    "tourCode": "NZ1",
+    "departureCode": "NZ1_27JAN2026",
+    "departureStartDate": "2026-01-27",
+    "departureEndDate": "2026-02-10",
+    "originalPrice": 3212,
+    "discountedPrice": 3212,
+    "capacity": 10,
+    "occupancy": 1
+  },
+  {
+    "tourCode": "SA1",
+    "departureCode": "SA1_28JAN2026",
+    "departureStartDate": "2026-01-28",
+    "departureEndDate": "2026-02-11",
+    "originalPrice": 2973,
+    "discountedPrice": 2973,
+    "capacity": 13,
+    "occupancy": 0
+  },
+  {
+    "tourCode": "EG1",
+    "departureCode": "EG1_31JAN2026",
+    "departureStartDate": "2026-01-31",
+    "departureEndDate": "2026-02-14",
+    "originalPrice": 3404,
+    "discountedPrice": 3404,
+    "capacity": 11,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "TH1",
+    "departureCode": "TH1_31JAN2026",
+    "departureStartDate": "2026-01-31",
+    "departureEndDate": "2026-02-15",
+    "originalPrice": 3050,
+    "discountedPrice": 3050,
+    "capacity": 13,
+    "occupancy": 3
+  },
+  {
+    "tourCode": "AR1",
+    "departureCode": "AR1_31JAN2026",
+    "departureStartDate": "2026-01-31",
+    "departureEndDate": "2026-02-14",
+    "originalPrice": 3467,
+    "discountedPrice": 3467,
+    "capacity": 12,
+    "occupancy": 10
+  },
+  {
+    "tourCode": "TH1",
+    "departureCode": "TH1_31JAN2026",
+    "departureStartDate": "2026-01-31",
+    "departureEndDate": "2026-02-15",
+    "originalPrice": 3191,
+    "discountedPrice": 3191,
+    "capacity": 14,
+    "occupancy": 4
+  },
+  {
+    "tourCode": "EG1",
+    "departureCode": "EG1_1FEB2026",
+    "departureStartDate": "2026-02-01",
+    "departureEndDate": "2026-02-14",
+    "originalPrice": 2578,
+    "discountedPrice": 2578,
+    "capacity": 13,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "CR1",
+    "departureCode": "CR1_1FEB2026",
+    "departureStartDate": "2026-02-01",
+    "departureEndDate": "2026-02-15",
+    "originalPrice": 2806,
+    "discountedPrice": 2806,
+    "capacity": 12,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "KE1",
+    "departureCode": "KE1_2FEB2026",
+    "departureStartDate": "2026-02-02",
+    "departureEndDate": "2026-02-16",
+    "originalPrice": 3422,
+    "discountedPrice": 3422,
+    "capacity": 11,
+    "occupancy": 7
+  },
+  {
+    "tourCode": "MX1",
+    "departureCode": "MX1_3FEB2026",
+    "departureStartDate": "2026-02-03",
+    "departureEndDate": "2026-02-17",
+    "originalPrice": 2889,
+    "discountedPrice": 2889,
+    "capacity": 10,
+    "occupancy": 4
+  },
+  {
+    "tourCode": "MX1",
+    "departureCode": "MX1_3FEB2026",
+    "departureStartDate": "2026-02-03",
+    "departureEndDate": "2026-02-17",
+    "originalPrice": 3615,
+    "discountedPrice": 3615,
+    "capacity": 12,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "IN1",
+    "departureCode": "IN1_3FEB2026",
+    "departureStartDate": "2026-02-03",
+    "departureEndDate": "2026-02-17",
+    "originalPrice": 3497,
+    "discountedPrice": 3497,
+    "capacity": 10,
+    "occupancy": 1
+  },
+  {
+    "tourCode": "EG1",
+    "departureCode": "EG1_4FEB2026",
+    "departureStartDate": "2026-02-04",
+    "departureEndDate": "2026-02-17",
+    "originalPrice": 3778,
+    "discountedPrice": 3778,
+    "capacity": 14,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "GR1",
+    "departureCode": "GR1_4FEB2026",
+    "departureStartDate": "2026-02-04",
+    "departureEndDate": "2026-02-17",
+    "originalPrice": 3027,
+    "discountedPrice": 3027,
+    "capacity": 14,
+    "occupancy": 0
+  },
+  {
+    "tourCode": "VI1",
+    "departureCode": "VI1_5FEB2026",
+    "departureStartDate": "2026-02-05",
+    "departureEndDate": "2026-02-20",
+    "originalPrice": 3035,
+    "discountedPrice": 3035,
+    "capacity": 10,
+    "occupancy": 10
+  },
+  {
+    "tourCode": "IC1",
+    "departureCode": "IC1_5FEB2026",
+    "departureStartDate": "2026-02-05",
+    "departureEndDate": "2026-02-20",
+    "originalPrice": 3317,
+    "discountedPrice": 3317,
+    "capacity": 12,
+    "occupancy": 6
+  },
+  {
+    "tourCode": "GR1",
+    "departureCode": "GR1_6FEB2026",
+    "departureStartDate": "2026-02-06",
+    "departureEndDate": "2026-02-21",
+    "originalPrice": 2730,
+    "discountedPrice": 2730,
+    "capacity": 11,
+    "occupancy": 7
+  },
+  {
+    "tourCode": "PE1",
+    "departureCode": "PE1_6FEB2026",
+    "departureStartDate": "2026-02-06",
+    "departureEndDate": "2026-02-21",
+    "originalPrice": 2949,
+    "discountedPrice": 2949,
+    "capacity": 13,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "IN1",
+    "departureCode": "IN1_6FEB2026",
+    "departureStartDate": "2026-02-06",
+    "departureEndDate": "2026-02-19",
+    "originalPrice": 3516,
+    "discountedPrice": 3516,
+    "capacity": 12,
+    "occupancy": 1
+  },
+  {
+    "tourCode": "IC1",
+    "departureCode": "IC1_7FEB2026",
+    "departureStartDate": "2026-02-07",
+    "departureEndDate": "2026-02-20",
+    "originalPrice": 3738,
+    "discountedPrice": 3738,
+    "capacity": 12,
+    "occupancy": 1
+  },
+  {
+    "tourCode": "PE1",
+    "departureCode": "PE1_8FEB2026",
+    "departureStartDate": "2026-02-08",
+    "departureEndDate": "2026-02-22",
+    "originalPrice": 2791,
+    "discountedPrice": 2791,
+    "capacity": 13,
+    "occupancy": 1
+  },
+  {
+    "tourCode": "JP2",
+    "departureCode": "JP2_9FEB2026",
+    "departureStartDate": "2026-02-09",
+    "departureEndDate": "2026-02-24",
+    "originalPrice": 2724,
+    "discountedPrice": 2724,
+    "capacity": 10,
+    "occupancy": 5
+  },
+  {
+    "tourCode": "AR1",
+    "departureCode": "AR1_9FEB2026",
+    "departureStartDate": "2026-02-09",
+    "departureEndDate": "2026-02-23",
+    "originalPrice": 2932,
+    "discountedPrice": 2932,
+    "capacity": 13,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "MX1",
+    "departureCode": "MX1_9FEB2026",
+    "departureStartDate": "2026-02-09",
+    "departureEndDate": "2026-02-23",
+    "originalPrice": 3632,
+    "discountedPrice": 3632,
+    "capacity": 12,
+    "occupancy": 3
+  },
+  {
+    "tourCode": "AR1",
+    "departureCode": "AR1_11FEB2026",
+    "departureStartDate": "2026-02-11",
+    "departureEndDate": "2026-02-24",
+    "originalPrice": 2976,
+    "discountedPrice": 2976,
+    "capacity": 12,
+    "occupancy": 10
+  },
+  {
+    "tourCode": "KE1",
+    "departureCode": "KE1_12FEB2026",
+    "departureStartDate": "2026-02-12",
+    "departureEndDate": "2026-02-26",
+    "originalPrice": 3257,
+    "discountedPrice": 3257,
+    "capacity": 11,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "IN1",
+    "departureCode": "IN1_13FEB2026",
+    "departureStartDate": "2026-02-13",
+    "departureEndDate": "2026-02-27",
+    "originalPrice": 2668,
+    "discountedPrice": 2668,
+    "capacity": 14,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "EG1",
+    "departureCode": "EG1_14FEB2026",
+    "departureStartDate": "2026-02-14",
+    "departureEndDate": "2026-02-27",
+    "originalPrice": 2805,
+    "discountedPrice": 2805,
+    "capacity": 10,
+    "occupancy": 4
+  },
+  {
+    "tourCode": "GR1",
+    "departureCode": "GR1_14FEB2026",
+    "departureStartDate": "2026-02-14",
+    "departureEndDate": "2026-02-28",
+    "originalPrice": 3219,
+    "discountedPrice": 3219,
+    "capacity": 14,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "EG1",
+    "departureCode": "EG1_14FEB2026",
+    "departureStartDate": "2026-02-14",
+    "departureEndDate": "2026-02-28",
+    "originalPrice": 2976,
+    "discountedPrice": 2976,
+    "capacity": 13,
+    "occupancy": 10
+  },
+  {
+    "tourCode": "VI1",
+    "departureCode": "VI1_14FEB2026",
+    "departureStartDate": "2026-02-14",
+    "departureEndDate": "2026-02-28",
+    "originalPrice": 2948,
+    "discountedPrice": 2948,
+    "capacity": 11,
+    "occupancy": 7
+  },
+  {
+    "tourCode": "TH1",
+    "departureCode": "TH1_15FEB2026",
+    "departureStartDate": "2026-02-15",
+    "departureEndDate": "2026-02-28",
+    "originalPrice": 3068,
+    "discountedPrice": 3068,
+    "capacity": 13,
+    "occupancy": 6
+  },
+  {
+    "tourCode": "KE1",
+    "departureCode": "KE1_16FEB2026",
+    "departureStartDate": "2026-02-16",
+    "departureEndDate": "2026-03-01",
+    "originalPrice": 2654,
+    "discountedPrice": 2654,
+    "capacity": 13,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "KE1",
+    "departureCode": "KE1_16FEB2026",
+    "departureStartDate": "2026-02-16",
+    "departureEndDate": "2026-03-02",
+    "originalPrice": 2619,
+    "discountedPrice": 2619,
+    "capacity": 13,
+    "occupancy": 7
+  },
+  {
+    "tourCode": "NZ1",
+    "departureCode": "NZ1_17FEB2026",
+    "departureStartDate": "2026-02-17",
+    "departureEndDate": "2026-03-03",
+    "originalPrice": 3732,
+    "discountedPrice": 3732,
+    "capacity": 10,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "CR1",
+    "departureCode": "CR1_17FEB2026",
+    "departureStartDate": "2026-02-17",
+    "departureEndDate": "2026-03-02",
+    "originalPrice": 3075,
+    "discountedPrice": 3075,
+    "capacity": 12,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "JP2",
+    "departureCode": "JP2_17FEB2026",
+    "departureStartDate": "2026-02-17",
+    "departureEndDate": "2026-03-02",
+    "originalPrice": 3220,
+    "discountedPrice": 3220,
+    "capacity": 11,
+    "occupancy": 4
+  },
+  {
+    "tourCode": "NZ1",
+    "departureCode": "NZ1_18FEB2026",
+    "departureStartDate": "2026-02-18",
+    "departureEndDate": "2026-03-03",
+    "originalPrice": 2717,
+    "discountedPrice": 2717,
+    "capacity": 11,
+    "occupancy": 10
+  },
+  {
+    "tourCode": "PE1",
+    "departureCode": "PE1_18FEB2026",
+    "departureStartDate": "2026-02-18",
+    "departureEndDate": "2026-03-03",
+    "originalPrice": 2572,
+    "discountedPrice": 2572,
+    "capacity": 10,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "IN1",
+    "departureCode": "IN1_19FEB2026",
+    "departureStartDate": "2026-02-19",
+    "departureEndDate": "2026-03-06",
+    "originalPrice": 3716,
+    "discountedPrice": 3716,
+    "capacity": 13,
+    "occupancy": 5
+  },
+  {
+    "tourCode": "GR1",
+    "departureCode": "GR1_19FEB2026",
+    "departureStartDate": "2026-02-19",
+    "departureEndDate": "2026-03-04",
+    "originalPrice": 3692,
+    "discountedPrice": 3692,
+    "capacity": 10,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "EG1",
+    "departureCode": "EG1_19FEB2026",
+    "departureStartDate": "2026-02-19",
+    "departureEndDate": "2026-03-05",
+    "originalPrice": 3722,
+    "discountedPrice": 3722,
+    "capacity": 13,
+    "occupancy": 6
+  },
+  {
+    "tourCode": "VI1",
+    "departureCode": "VI1_19FEB2026",
+    "departureStartDate": "2026-02-19",
+    "departureEndDate": "2026-03-06",
+    "originalPrice": 2608,
+    "discountedPrice": 2608,
+    "capacity": 11,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "IN1",
+    "departureCode": "IN1_20FEB2026",
+    "departureStartDate": "2026-02-20",
+    "departureEndDate": "2026-03-07",
+    "originalPrice": 3499,
+    "discountedPrice": 3499,
+    "capacity": 14,
+    "occupancy": 6
+  },
+  {
+    "tourCode": "VI1",
+    "departureCode": "VI1_20FEB2026",
+    "departureStartDate": "2026-02-20",
+    "departureEndDate": "2026-03-07",
+    "originalPrice": 2847,
+    "discountedPrice": 2847,
+    "capacity": 13,
+    "occupancy": 6
+  },
+  {
+    "tourCode": "IC1",
+    "departureCode": "IC1_21FEB2026",
+    "departureStartDate": "2026-02-21",
+    "departureEndDate": "2026-03-06",
+    "originalPrice": 2655,
+    "discountedPrice": 2655,
+    "capacity": 14,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "VI1",
+    "departureCode": "VI1_21FEB2026",
+    "departureStartDate": "2026-02-21",
+    "departureEndDate": "2026-03-08",
+    "originalPrice": 2569,
+    "discountedPrice": 2569,
+    "capacity": 14,
+    "occupancy": 5
+  },
+  {
+    "tourCode": "CR1",
+    "departureCode": "CR1_22FEB2026",
+    "departureStartDate": "2026-02-22",
+    "departureEndDate": "2026-03-07",
+    "originalPrice": 3747,
+    "discountedPrice": 3747,
+    "capacity": 12,
+    "occupancy": 7
+  },
+  {
+    "tourCode": "JP2",
+    "departureCode": "JP2_22FEB2026",
+    "departureStartDate": "2026-02-22",
+    "departureEndDate": "2026-03-09",
+    "originalPrice": 3273,
+    "discountedPrice": 3273,
+    "capacity": 14,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "AR1",
+    "departureCode": "AR1_22FEB2026",
+    "departureStartDate": "2026-02-22",
+    "departureEndDate": "2026-03-08",
+    "originalPrice": 3421,
+    "discountedPrice": 3421,
+    "capacity": 11,
+    "occupancy": 4
+  },
+  {
+    "tourCode": "CO1",
+    "departureCode": "CO1_23FEB2026",
+    "departureStartDate": "2026-02-23",
+    "departureEndDate": "2026-03-08",
+    "originalPrice": 3352,
+    "discountedPrice": 3352,
+    "capacity": 14,
+    "occupancy": 10
+  },
+  {
+    "tourCode": "GR1",
+    "departureCode": "GR1_23FEB2026",
+    "departureStartDate": "2026-02-23",
+    "departureEndDate": "2026-03-08",
+    "originalPrice": 2732,
+    "discountedPrice": 2732,
+    "capacity": 10,
+    "occupancy": 0
+  },
+  {
+    "tourCode": "CR1",
+    "departureCode": "CR1_24FEB2026",
+    "departureStartDate": "2026-02-24",
+    "departureEndDate": "2026-03-11",
+    "originalPrice": 3098,
+    "discountedPrice": 3098,
+    "capacity": 12,
+    "occupancy": 7
+  },
+  {
+    "tourCode": "JP2",
+    "departureCode": "JP2_27FEB2026",
+    "departureStartDate": "2026-02-27",
+    "departureEndDate": "2026-03-13",
+    "originalPrice": 3726,
+    "discountedPrice": 3726,
+    "capacity": 14,
+    "occupancy": 0
+  },
+  {
+    "tourCode": "NZ1",
+    "departureCode": "NZ1_28FEB2026",
+    "departureStartDate": "2026-02-28",
+    "departureEndDate": "2026-03-15",
+    "originalPrice": 2725,
+    "discountedPrice": 2725,
+    "capacity": 10,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "AR1",
+    "departureCode": "AR1_1MAR2026",
+    "departureStartDate": "2026-03-01",
+    "departureEndDate": "2026-03-14",
+    "originalPrice": 3307,
+    "discountedPrice": 3307,
+    "capacity": 12,
+    "occupancy": 7
+  },
+  {
+    "tourCode": "IC1",
+    "departureCode": "IC1_1MAR2026",
+    "departureStartDate": "2026-03-01",
+    "departureEndDate": "2026-03-14",
+    "originalPrice": 3778,
+    "discountedPrice": 3778,
+    "capacity": 14,
+    "occupancy": 6
+  },
+  {
+    "tourCode": "NZ1",
+    "departureCode": "NZ1_1MAR2026",
+    "departureStartDate": "2026-03-01",
+    "departureEndDate": "2026-03-15",
+    "originalPrice": 3531,
+    "discountedPrice": 3531,
+    "capacity": 14,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "VI1",
+    "departureCode": "VI1_2MAR2026",
+    "departureStartDate": "2026-03-02",
+    "departureEndDate": "2026-03-17",
+    "originalPrice": 3737,
+    "discountedPrice": 3737,
+    "capacity": 11,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "SA1",
+    "departureCode": "SA1_5MAR2026",
+    "departureStartDate": "2026-03-05",
+    "departureEndDate": "2026-03-20",
+    "originalPrice": 3288,
+    "discountedPrice": 3288,
+    "capacity": 11,
+    "occupancy": 3
+  },
+  {
+    "tourCode": "AR1",
+    "departureCode": "AR1_5MAR2026",
+    "departureStartDate": "2026-03-05",
+    "departureEndDate": "2026-03-19",
+    "originalPrice": 3669,
+    "discountedPrice": 3669,
+    "capacity": 13,
+    "occupancy": 10
+  },
+  {
+    "tourCode": "IN1",
+    "departureCode": "IN1_5MAR2026",
+    "departureStartDate": "2026-03-05",
+    "departureEndDate": "2026-03-18",
+    "originalPrice": 3715,
+    "discountedPrice": 3715,
+    "capacity": 14,
+    "occupancy": 4
+  },
+  {
+    "tourCode": "JP2",
+    "departureCode": "JP2_5MAR2026",
+    "departureStartDate": "2026-03-05",
+    "departureEndDate": "2026-03-18",
+    "originalPrice": 2819,
+    "discountedPrice": 2819,
+    "capacity": 10,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "IN1",
+    "departureCode": "IN1_5MAR2026",
+    "departureStartDate": "2026-03-05",
+    "departureEndDate": "2026-03-20",
+    "originalPrice": 3587,
+    "discountedPrice": 3587,
+    "capacity": 10,
+    "occupancy": 7
+  },
+  {
+    "tourCode": "CO1",
+    "departureCode": "CO1_5MAR2026",
+    "departureStartDate": "2026-03-05",
+    "departureEndDate": "2026-03-19",
+    "originalPrice": 3023,
+    "discountedPrice": 3023,
+    "capacity": 12,
+    "occupancy": 5
+  },
+  {
+    "tourCode": "JP2",
+    "departureCode": "JP2_6MAR2026",
+    "departureStartDate": "2026-03-06",
+    "departureEndDate": "2026-03-21",
+    "originalPrice": 3225,
+    "discountedPrice": 3225,
+    "capacity": 10,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "TH1",
+    "departureCode": "TH1_7MAR2026",
+    "departureStartDate": "2026-03-07",
+    "departureEndDate": "2026-03-21",
+    "originalPrice": 3068,
+    "discountedPrice": 3068,
+    "capacity": 14,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "EG1",
+    "departureCode": "EG1_8MAR2026",
+    "departureStartDate": "2026-03-08",
+    "departureEndDate": "2026-03-22",
+    "originalPrice": 3058,
+    "discountedPrice": 3058,
+    "capacity": 12,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "EG1",
+    "departureCode": "EG1_8MAR2026",
+    "departureStartDate": "2026-03-08",
+    "departureEndDate": "2026-03-21",
+    "originalPrice": 3134,
+    "discountedPrice": 3134,
+    "capacity": 12,
+    "occupancy": 1
+  },
+  {
+    "tourCode": "CO1",
+    "departureCode": "CO1_9MAR2026",
+    "departureStartDate": "2026-03-09",
+    "departureEndDate": "2026-03-22",
+    "originalPrice": 2831,
+    "discountedPrice": 2831,
+    "capacity": 13,
+    "occupancy": 3
+  },
+  {
+    "tourCode": "CR1",
+    "departureCode": "CR1_9MAR2026",
+    "departureStartDate": "2026-03-09",
+    "departureEndDate": "2026-03-24",
+    "originalPrice": 3542,
+    "discountedPrice": 3542,
+    "capacity": 13,
+    "occupancy": 7
+  },
+  {
+    "tourCode": "EG1",
+    "departureCode": "EG1_10MAR2026",
+    "departureStartDate": "2026-03-10",
+    "departureEndDate": "2026-03-23",
+    "originalPrice": 2542,
+    "discountedPrice": 2542,
+    "capacity": 12,
+    "occupancy": 4
+  },
+  {
+    "tourCode": "MX1",
+    "departureCode": "MX1_10MAR2026",
+    "departureStartDate": "2026-03-10",
+    "departureEndDate": "2026-03-24",
+    "originalPrice": 3452,
+    "discountedPrice": 3452,
+    "capacity": 11,
+    "occupancy": 10
+  },
+  {
+    "tourCode": "GR1",
+    "departureCode": "GR1_11MAR2026",
+    "departureStartDate": "2026-03-11",
+    "departureEndDate": "2026-03-26",
+    "originalPrice": 3524,
+    "discountedPrice": 3524,
+    "capacity": 10,
+    "occupancy": 1
+  },
+  {
+    "tourCode": "NZ1",
+    "departureCode": "NZ1_12MAR2026",
+    "departureStartDate": "2026-03-12",
+    "departureEndDate": "2026-03-25",
+    "originalPrice": 3002,
+    "discountedPrice": 3002,
+    "capacity": 11,
+    "occupancy": 3
+  },
+  {
+    "tourCode": "CO1",
+    "departureCode": "CO1_12MAR2026",
+    "departureStartDate": "2026-03-12",
+    "departureEndDate": "2026-03-26",
+    "originalPrice": 2854,
+    "discountedPrice": 2854,
+    "capacity": 13,
+    "occupancy": 1
+  },
+  {
+    "tourCode": "SA1",
+    "departureCode": "SA1_13MAR2026",
+    "departureStartDate": "2026-03-13",
+    "departureEndDate": "2026-03-28",
+    "originalPrice": 2844,
+    "discountedPrice": 2844,
+    "capacity": 12,
+    "occupancy": 1
+  },
+  {
+    "tourCode": "CO1",
+    "departureCode": "CO1_13MAR2026",
+    "departureStartDate": "2026-03-13",
+    "departureEndDate": "2026-03-26",
+    "originalPrice": 2530,
+    "discountedPrice": 2530,
+    "capacity": 12,
+    "occupancy": 1
+  },
+  {
+    "tourCode": "NZ1",
+    "departureCode": "NZ1_15MAR2026",
+    "departureStartDate": "2026-03-15",
+    "departureEndDate": "2026-03-28",
+    "originalPrice": 2613,
+    "discountedPrice": 2613,
+    "capacity": 14,
+    "occupancy": 6
+  },
+  {
+    "tourCode": "GR1",
+    "departureCode": "GR1_15MAR2026",
+    "departureStartDate": "2026-03-15",
+    "departureEndDate": "2026-03-29",
+    "originalPrice": 3321,
+    "discountedPrice": 3321,
+    "capacity": 13,
+    "occupancy": 4
+  },
+  {
+    "tourCode": "VI1",
+    "departureCode": "VI1_17MAR2026",
+    "departureStartDate": "2026-03-17",
+    "departureEndDate": "2026-04-01",
+    "originalPrice": 3091,
+    "discountedPrice": 3091,
+    "capacity": 12,
+    "occupancy": 5
+  },
+  {
+    "tourCode": "PE1",
+    "departureCode": "PE1_17MAR2026",
+    "departureStartDate": "2026-03-17",
+    "departureEndDate": "2026-03-30",
+    "originalPrice": 3427,
+    "discountedPrice": 3427,
+    "capacity": 14,
+    "occupancy": 3
+  },
+  {
+    "tourCode": "PE1",
+    "departureCode": "PE1_18MAR2026",
+    "departureStartDate": "2026-03-18",
+    "departureEndDate": "2026-03-31",
+    "originalPrice": 2583,
+    "discountedPrice": 2583,
+    "capacity": 14,
+    "occupancy": 4
+  },
+  {
+    "tourCode": "EG1",
+    "departureCode": "EG1_19MAR2026",
+    "departureStartDate": "2026-03-19",
+    "departureEndDate": "2026-04-01",
+    "originalPrice": 3226,
+    "discountedPrice": 3226,
+    "capacity": 14,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "KE1",
+    "departureCode": "KE1_20MAR2026",
+    "departureStartDate": "2026-03-20",
+    "departureEndDate": "2026-04-04",
+    "originalPrice": 3055,
+    "discountedPrice": 3055,
+    "capacity": 10,
+    "occupancy": 10
+  },
+  {
+    "tourCode": "PE1",
+    "departureCode": "PE1_21MAR2026",
+    "departureStartDate": "2026-03-21",
+    "departureEndDate": "2026-04-03",
+    "originalPrice": 2726,
+    "discountedPrice": 2726,
+    "capacity": 11,
+    "occupancy": 7
+  },
+  {
+    "tourCode": "CO1",
+    "departureCode": "CO1_21MAR2026",
+    "departureStartDate": "2026-03-21",
+    "departureEndDate": "2026-04-03",
+    "originalPrice": 3324,
+    "discountedPrice": 3324,
+    "capacity": 12,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "IC1",
+    "departureCode": "IC1_22MAR2026",
+    "departureStartDate": "2026-03-22",
+    "departureEndDate": "2026-04-06",
+    "originalPrice": 2585,
+    "discountedPrice": 2585,
+    "capacity": 13,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "PE1",
+    "departureCode": "PE1_23MAR2026",
+    "departureStartDate": "2026-03-23",
+    "departureEndDate": "2026-04-06",
+    "originalPrice": 2699,
+    "discountedPrice": 2699,
+    "capacity": 14,
+    "occupancy": 1
+  },
+  {
+    "tourCode": "AR1",
+    "departureCode": "AR1_23MAR2026",
+    "departureStartDate": "2026-03-23",
+    "departureEndDate": "2026-04-05",
+    "originalPrice": 3275,
+    "discountedPrice": 3275,
+    "capacity": 14,
+    "occupancy": 7
+  },
+  {
+    "tourCode": "IC1",
+    "departureCode": "IC1_24MAR2026",
+    "departureStartDate": "2026-03-24",
+    "departureEndDate": "2026-04-06",
+    "originalPrice": 3407,
+    "discountedPrice": 3407,
+    "capacity": 14,
+    "occupancy": 3
+  },
+  {
+    "tourCode": "PE1",
+    "departureCode": "PE1_24MAR2026",
+    "departureStartDate": "2026-03-24",
+    "departureEndDate": "2026-04-06",
+    "originalPrice": 3573,
+    "discountedPrice": 3573,
+    "capacity": 11,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "AR1",
+    "departureCode": "AR1_24MAR2026",
+    "departureStartDate": "2026-03-24",
+    "departureEndDate": "2026-04-07",
+    "originalPrice": 3030,
+    "discountedPrice": 3030,
+    "capacity": 12,
+    "occupancy": 10
+  },
+  {
+    "tourCode": "MX1",
+    "departureCode": "MX1_25MAR2026",
+    "departureStartDate": "2026-03-25",
+    "departureEndDate": "2026-04-08",
+    "originalPrice": 2565,
+    "discountedPrice": 2565,
+    "capacity": 12,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "GR1",
+    "departureCode": "GR1_25MAR2026",
+    "departureStartDate": "2026-03-25",
+    "departureEndDate": "2026-04-08",
+    "originalPrice": 3298,
+    "discountedPrice": 3298,
+    "capacity": 10,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "KE1",
+    "departureCode": "KE1_27MAR2026",
+    "departureStartDate": "2026-03-27",
+    "departureEndDate": "2026-04-09",
+    "originalPrice": 3308,
+    "discountedPrice": 3308,
+    "capacity": 12,
+    "occupancy": 0
+  },
+  {
+    "tourCode": "TH1",
+    "departureCode": "TH1_27MAR2026",
+    "departureStartDate": "2026-03-27",
+    "departureEndDate": "2026-04-11",
+    "originalPrice": 2758,
+    "discountedPrice": 2758,
+    "capacity": 10,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "TH1",
+    "departureCode": "TH1_27MAR2026",
+    "departureStartDate": "2026-03-27",
+    "departureEndDate": "2026-04-09",
+    "originalPrice": 3142,
+    "discountedPrice": 3142,
+    "capacity": 14,
+    "occupancy": 0
+  },
+  {
+    "tourCode": "SA1",
+    "departureCode": "SA1_27MAR2026",
+    "departureStartDate": "2026-03-27",
+    "departureEndDate": "2026-04-09",
+    "originalPrice": 2628,
+    "discountedPrice": 2628,
+    "capacity": 12,
+    "occupancy": 3
+  },
+  {
+    "tourCode": "NZ1",
+    "departureCode": "NZ1_28MAR2026",
+    "departureStartDate": "2026-03-28",
+    "departureEndDate": "2026-04-10",
+    "originalPrice": 3200,
+    "discountedPrice": 3200,
+    "capacity": 12,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "IC1",
+    "departureCode": "IC1_29MAR2026",
+    "departureStartDate": "2026-03-29",
+    "departureEndDate": "2026-04-13",
+    "originalPrice": 3456,
+    "discountedPrice": 3456,
+    "capacity": 13,
+    "occupancy": 10
+  },
+  {
+    "tourCode": "NZ1",
+    "departureCode": "NZ1_29MAR2026",
+    "departureStartDate": "2026-03-29",
+    "departureEndDate": "2026-04-13",
+    "originalPrice": 3447,
+    "discountedPrice": 3447,
+    "capacity": 14,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "CR1",
+    "departureCode": "CR1_29MAR2026",
+    "departureStartDate": "2026-03-29",
+    "departureEndDate": "2026-04-13",
+    "originalPrice": 3218,
+    "discountedPrice": 3218,
+    "capacity": 11,
+    "occupancy": 10
+  },
+  {
+    "tourCode": "VI1",
+    "departureCode": "VI1_29MAR2026",
+    "departureStartDate": "2026-03-29",
+    "departureEndDate": "2026-04-12",
+    "originalPrice": 2899,
+    "discountedPrice": 2899,
+    "capacity": 10,
+    "occupancy": 0
+  },
+  {
+    "tourCode": "NZ1",
+    "departureCode": "NZ1_30MAR2026",
+    "departureStartDate": "2026-03-30",
+    "departureEndDate": "2026-04-13",
+    "originalPrice": 2708,
+    "discountedPrice": 2708,
+    "capacity": 10,
+    "occupancy": 4
+  },
+  {
+    "tourCode": "KE1",
+    "departureCode": "KE1_31MAR2026",
+    "departureStartDate": "2026-03-31",
+    "departureEndDate": "2026-04-13",
+    "originalPrice": 2801,
+    "discountedPrice": 2801,
+    "capacity": 14,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "AR1",
+    "departureCode": "AR1_1APR2026",
+    "departureStartDate": "2026-04-01",
+    "departureEndDate": "2026-04-15",
+    "originalPrice": 3287,
+    "discountedPrice": 3287,
+    "capacity": 14,
+    "occupancy": 10
+  },
+  {
+    "tourCode": "PE1",
+    "departureCode": "PE1_2APR2026",
+    "departureStartDate": "2026-04-02",
+    "departureEndDate": "2026-04-15",
+    "originalPrice": 3118,
+    "discountedPrice": 3118,
+    "capacity": 11,
+    "occupancy": 5
+  },
+  {
+    "tourCode": "CO1",
+    "departureCode": "CO1_4APR2026",
+    "departureStartDate": "2026-04-04",
+    "departureEndDate": "2026-04-17",
+    "originalPrice": 2644,
+    "discountedPrice": 2644,
+    "capacity": 13,
+    "occupancy": 0
+  },
+  {
+    "tourCode": "NZ1",
+    "departureCode": "NZ1_4APR2026",
+    "departureStartDate": "2026-04-04",
+    "departureEndDate": "2026-04-17",
+    "originalPrice": 3294,
+    "discountedPrice": 3294,
+    "capacity": 10,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "AR1",
+    "departureCode": "AR1_4APR2026",
+    "departureStartDate": "2026-04-04",
+    "departureEndDate": "2026-04-17",
+    "originalPrice": 3337,
+    "discountedPrice": 3337,
+    "capacity": 11,
+    "occupancy": 4
+  },
+  {
+    "tourCode": "TH1",
+    "departureCode": "TH1_5APR2026",
+    "departureStartDate": "2026-04-05",
+    "departureEndDate": "2026-04-19",
+    "originalPrice": 3027,
+    "discountedPrice": 3027,
+    "capacity": 10,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "CR1",
+    "departureCode": "CR1_7APR2026",
+    "departureStartDate": "2026-04-06",
+    "departureEndDate": "2026-04-21",
+    "originalPrice": 2566,
+    "discountedPrice": 2566,
+    "capacity": 11,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "JP2",
+    "departureCode": "JP2_6APR2026",
+    "departureStartDate": "2026-04-06",
+    "departureEndDate": "2026-04-19",
+    "originalPrice": 3591,
+    "discountedPrice": 3591,
+    "capacity": 12,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "SA1",
+    "departureCode": "SA1_6APR2026",
+    "departureStartDate": "2026-04-06",
+    "departureEndDate": "2026-04-21",
+    "originalPrice": 2723,
+    "discountedPrice": 2723,
+    "capacity": 12,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "MX1",
+    "departureCode": "MX1_7APR2026",
+    "departureStartDate": "2026-04-07",
+    "departureEndDate": "2026-04-20",
+    "originalPrice": 2708,
+    "discountedPrice": 2708,
+    "capacity": 11,
+    "occupancy": 1
+  },
+  {
+    "tourCode": "NZ1",
+    "departureCode": "NZ1_9APR2026",
+    "departureStartDate": "2026-04-09",
+    "departureEndDate": "2026-04-22",
+    "originalPrice": 2678,
+    "discountedPrice": 2678,
+    "capacity": 10,
+    "occupancy": 3
+  },
+  {
+    "tourCode": "IN1",
+    "departureCode": "IN1_10APR2026",
+    "departureStartDate": "2026-04-10",
+    "departureEndDate": "2026-04-25",
+    "originalPrice": 2597,
+    "discountedPrice": 2597,
+    "capacity": 13,
+    "occupancy": 10
+  },
+  {
+    "tourCode": "JP2",
+    "departureCode": "JP2_10APR2026",
+    "departureStartDate": "2026-04-10",
+    "departureEndDate": "2026-04-24",
+    "originalPrice": 2901,
+    "discountedPrice": 2901,
+    "capacity": 12,
+    "occupancy": 5
+  },
+  {
+    "tourCode": "IC1",
+    "departureCode": "IC1_10APR2026",
+    "departureStartDate": "2026-04-10",
+    "departureEndDate": "2026-04-24",
+    "originalPrice": 2756,
+    "discountedPrice": 2756,
+    "capacity": 10,
+    "occupancy": 10
+  },
+  {
+    "tourCode": "AR1",
+    "departureCode": "AR1_11APR2026",
+    "departureStartDate": "2026-04-11",
+    "departureEndDate": "2026-04-26",
+    "originalPrice": 3625,
+    "discountedPrice": 3625,
+    "capacity": 10,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "AR1",
+    "departureCode": "AR1_11APR2026",
+    "departureStartDate": "2026-04-11",
+    "departureEndDate": "2026-04-26",
+    "originalPrice": 3461,
+    "discountedPrice": 3461,
+    "capacity": 13,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "IC1",
+    "departureCode": "IC1_11APR2026",
+    "departureStartDate": "2026-04-11",
+    "departureEndDate": "2026-04-24",
+    "originalPrice": 2518,
+    "discountedPrice": 2518,
+    "capacity": 11,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "MX1",
+    "departureCode": "MX1_12APR2026",
+    "departureStartDate": "2026-04-12",
+    "departureEndDate": "2026-04-26",
+    "originalPrice": 3776,
+    "discountedPrice": 3776,
+    "capacity": 11,
+    "occupancy": 0
+  },
+  {
+    "tourCode": "PE1",
+    "departureCode": "PE1_14APR2026",
+    "departureStartDate": "2026-04-13",
+    "departureEndDate": "2026-04-27",
+    "originalPrice": 2644,
+    "discountedPrice": 2644,
+    "capacity": 10,
+    "occupancy": 0
+  },
+  {
+    "tourCode": "MX1",
+    "departureCode": "MX1_13APR2026",
+    "departureStartDate": "2026-04-13",
+    "departureEndDate": "2026-04-27",
+    "originalPrice": 3328,
+    "discountedPrice": 3328,
+    "capacity": 13,
+    "occupancy": 1
+  },
+  {
+    "tourCode": "NZ1",
+    "departureCode": "NZ1_14APR2026",
+    "departureStartDate": "2026-04-14",
+    "departureEndDate": "2026-04-27",
+    "originalPrice": 3049,
+    "discountedPrice": 3049,
+    "capacity": 11,
+    "occupancy": 5
+  },
+  {
+    "tourCode": "EG1",
+    "departureCode": "EG1_15APR2026",
+    "departureStartDate": "2026-04-15",
+    "departureEndDate": "2026-04-28",
+    "originalPrice": 3397,
+    "discountedPrice": 3397,
+    "capacity": 14,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "KE1",
+    "departureCode": "KE1_15APR2026",
+    "departureStartDate": "2026-04-15",
+    "departureEndDate": "2026-04-30",
+    "originalPrice": 2573,
+    "discountedPrice": 2573,
+    "capacity": 14,
+    "occupancy": 0
+  },
+  {
+    "tourCode": "CO1",
+    "departureCode": "CO1_17APR2026",
+    "departureStartDate": "2026-04-17",
+    "departureEndDate": "2026-04-30",
+    "originalPrice": 3435,
+    "discountedPrice": 3435,
+    "capacity": 11,
+    "occupancy": 6
+  },
+  {
+    "tourCode": "TH1",
+    "departureCode": "TH1_17APR2026",
+    "departureStartDate": "2026-04-17",
+    "departureEndDate": "2026-05-02",
+    "originalPrice": 2778,
+    "discountedPrice": 2778,
+    "capacity": 11,
+    "occupancy": 4
+  },
+  {
+    "tourCode": "CR1",
+    "departureCode": "CR1_17APR2026",
+    "departureStartDate": "2026-04-17",
+    "departureEndDate": "2026-05-01",
+    "originalPrice": 2781,
+    "discountedPrice": 2781,
+    "capacity": 14,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "CO1",
+    "departureCode": "CO1_17APR2026",
+    "departureStartDate": "2026-04-17",
+    "departureEndDate": "2026-05-01",
+    "originalPrice": 3082,
+    "discountedPrice": 3082,
+    "capacity": 10,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "GR1",
+    "departureCode": "GR1_17APR2026",
+    "departureStartDate": "2026-04-17",
+    "departureEndDate": "2026-05-01",
+    "originalPrice": 2718,
+    "discountedPrice": 2718,
+    "capacity": 10,
+    "occupancy": 3
+  },
+  {
+    "tourCode": "PE1",
+    "departureCode": "PE1_18APR2026",
+    "departureStartDate": "2026-04-18",
+    "departureEndDate": "2026-05-01",
+    "originalPrice": 3278,
+    "discountedPrice": 3278,
+    "capacity": 13,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "EG1",
+    "departureCode": "EG1_19APR2026",
+    "departureStartDate": "2026-04-19",
+    "departureEndDate": "2026-05-04",
+    "originalPrice": 3200,
+    "discountedPrice": 3200,
+    "capacity": 14,
+    "occupancy": 7
+  },
+  {
+    "tourCode": "NZ1",
+    "departureCode": "NZ1_19APR2026",
+    "departureStartDate": "2026-04-19",
+    "departureEndDate": "2026-05-03",
+    "originalPrice": 3321,
+    "discountedPrice": 3321,
+    "capacity": 12,
+    "occupancy": 5
+  },
+  {
+    "tourCode": "TH1",
+    "departureCode": "TH1_20APR2026",
+    "departureStartDate": "2026-04-20",
+    "departureEndDate": "2026-05-05",
+    "originalPrice": 3140,
+    "discountedPrice": 3140,
+    "capacity": 10,
+    "occupancy": 3
+  },
+  {
+    "tourCode": "GR1",
+    "departureCode": "GR1_21APR2026",
+    "departureStartDate": "2026-04-21",
+    "departureEndDate": "2026-05-06",
+    "originalPrice": 3178,
+    "discountedPrice": 3178,
+    "capacity": 10,
+    "occupancy": 5
+  },
+  {
+    "tourCode": "MX1",
+    "departureCode": "MX1_22APR2026",
+    "departureStartDate": "2026-04-22",
+    "departureEndDate": "2026-05-05",
+    "originalPrice": 3377,
+    "discountedPrice": 3377,
+    "capacity": 14,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "VI1",
+    "departureCode": "VI1_23APR2026",
+    "departureStartDate": "2026-04-23",
+    "departureEndDate": "2026-05-07",
+    "originalPrice": 3537,
+    "discountedPrice": 3537,
+    "capacity": 12,
+    "occupancy": 6
+  },
+  {
+    "tourCode": "KE1",
+    "departureCode": "KE1_23APR2026",
+    "departureStartDate": "2026-04-23",
+    "departureEndDate": "2026-05-08",
+    "originalPrice": 3702,
+    "discountedPrice": 3702,
+    "capacity": 14,
+    "occupancy": 3
+  },
+  {
+    "tourCode": "CO1",
+    "departureCode": "CO1_23APR2026",
+    "departureStartDate": "2026-04-23",
+    "departureEndDate": "2026-05-07",
+    "originalPrice": 3200,
+    "discountedPrice": 3200,
+    "capacity": 10,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "VI1",
+    "departureCode": "VI1_25APR2026",
+    "departureStartDate": "2026-04-25",
+    "departureEndDate": "2026-05-10",
+    "originalPrice": 3159,
+    "discountedPrice": 3159,
+    "capacity": 10,
+    "occupancy": 7
+  },
+  {
+    "tourCode": "KE1",
+    "departureCode": "KE1_25APR2026",
+    "departureStartDate": "2026-04-25",
+    "departureEndDate": "2026-05-10",
+    "originalPrice": 3395,
+    "discountedPrice": 3395,
+    "capacity": 14,
+    "occupancy": 1
+  },
+  {
+    "tourCode": "AR1",
+    "departureCode": "AR1_25APR2026",
+    "departureStartDate": "2026-04-25",
+    "departureEndDate": "2026-05-08",
+    "originalPrice": 3597,
+    "discountedPrice": 3597,
+    "capacity": 13,
+    "occupancy": 5
+  },
+  {
+    "tourCode": "NZ1",
+    "departureCode": "NZ1_26APR2026",
+    "departureStartDate": "2026-04-26",
+    "departureEndDate": "2026-05-11",
+    "originalPrice": 3210,
+    "discountedPrice": 3210,
+    "capacity": 13,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "SA1",
+    "departureCode": "SA1_26APR2026",
+    "departureStartDate": "2026-04-26",
+    "departureEndDate": "2026-05-11",
+    "originalPrice": 3681,
+    "discountedPrice": 3681,
+    "capacity": 11,
+    "occupancy": 7
+  },
+  {
+    "tourCode": "TH1",
+    "departureCode": "TH1_26APR2026",
+    "departureStartDate": "2026-04-26",
+    "departureEndDate": "2026-05-09",
+    "originalPrice": 3294,
+    "discountedPrice": 3294,
+    "capacity": 11,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "IC1",
+    "departureCode": "IC1_27APR2026",
+    "departureStartDate": "2026-04-27",
+    "departureEndDate": "2026-05-12",
+    "originalPrice": 2627,
+    "discountedPrice": 2627,
+    "capacity": 10,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "EG1",
+    "departureCode": "EG1_29APR2026",
+    "departureStartDate": "2026-04-29",
+    "departureEndDate": "2026-05-12",
+    "originalPrice": 3348,
+    "discountedPrice": 3348,
+    "capacity": 12,
+    "occupancy": 1
+  },
+  {
+    "tourCode": "JP2",
+    "departureCode": "JP2_29APR2026",
+    "departureStartDate": "2026-04-29",
+    "departureEndDate": "2026-05-14",
+    "originalPrice": 2609,
+    "discountedPrice": 2609,
+    "capacity": 10,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "CO1",
+    "departureCode": "CO1_2MAY2026",
+    "departureStartDate": "2026-05-02",
+    "departureEndDate": "2026-05-16",
+    "originalPrice": 2956,
+    "discountedPrice": 2956,
+    "capacity": 11,
+    "occupancy": 4
+  },
+  {
+    "tourCode": "MX1",
+    "departureCode": "MX1_2MAY2026",
+    "departureStartDate": "2026-05-02",
+    "departureEndDate": "2026-05-17",
+    "originalPrice": 2706,
+    "discountedPrice": 2706,
+    "capacity": 10,
+    "occupancy": 4
+  },
+  {
+    "tourCode": "CO1",
+    "departureCode": "CO1_2MAY2026",
+    "departureStartDate": "2026-05-02",
+    "departureEndDate": "2026-05-16",
+    "originalPrice": 2878,
+    "discountedPrice": 2878,
+    "capacity": 10,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "PE1",
+    "departureCode": "PE1_5MAY2026",
+    "departureStartDate": "2026-05-05",
+    "departureEndDate": "2026-05-18",
+    "originalPrice": 3331,
+    "discountedPrice": 3331,
+    "capacity": 14,
+    "occupancy": 7
+  },
+  {
+    "tourCode": "CO1",
+    "departureCode": "CO1_5MAY2026",
+    "departureStartDate": "2026-05-05",
+    "departureEndDate": "2026-05-18",
+    "originalPrice": 3612,
+    "discountedPrice": 3612,
+    "capacity": 14,
+    "occupancy": 0
+  },
+  {
+    "tourCode": "IN1",
+    "departureCode": "IN1_6MAY2026",
+    "departureStartDate": "2026-05-06",
+    "departureEndDate": "2026-05-20",
+    "originalPrice": 2732,
+    "discountedPrice": 2732,
+    "capacity": 10,
+    "occupancy": 0
+  },
+  {
+    "tourCode": "CR1",
+    "departureCode": "CR1_8MAY2026",
+    "departureStartDate": "2026-05-07",
+    "departureEndDate": "2026-05-20",
+    "originalPrice": 2604,
+    "discountedPrice": 2604,
+    "capacity": 11,
+    "occupancy": 0
+  },
+  {
+    "tourCode": "MX1",
+    "departureCode": "MX1_8MAY2026",
+    "departureStartDate": "2026-05-08",
+    "departureEndDate": "2026-05-23",
+    "originalPrice": 2675,
+    "discountedPrice": 2675,
+    "capacity": 12,
+    "occupancy": 3
+  },
+  {
+    "tourCode": "JP2",
+    "departureCode": "JP2_8MAY2026",
+    "departureStartDate": "2026-05-08",
+    "departureEndDate": "2026-05-21",
+    "originalPrice": 3424,
+    "discountedPrice": 3424,
+    "capacity": 13,
+    "occupancy": 6
+  },
+  {
+    "tourCode": "TH1",
+    "departureCode": "TH1_9MAY2026",
+    "departureStartDate": "2026-05-09",
+    "departureEndDate": "2026-05-23",
+    "originalPrice": 3079,
+    "discountedPrice": 3079,
+    "capacity": 11,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "CO1",
+    "departureCode": "CO1_9MAY2026",
+    "departureStartDate": "2026-05-09",
+    "departureEndDate": "2026-05-23",
+    "originalPrice": 3422,
+    "discountedPrice": 3422,
+    "capacity": 12,
+    "occupancy": 6
+  },
+  {
+    "tourCode": "CR1",
+    "departureCode": "CR1_9MAY2026",
+    "departureStartDate": "2026-05-09",
+    "departureEndDate": "2026-05-23",
+    "originalPrice": 2902,
+    "discountedPrice": 2902,
+    "capacity": 13,
+    "occupancy": 0
+  },
+  {
+    "tourCode": "CO1",
+    "departureCode": "CO1_10MAY2026",
+    "departureStartDate": "2026-05-10",
+    "departureEndDate": "2026-05-24",
+    "originalPrice": 2839,
+    "discountedPrice": 2839,
+    "capacity": 14,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "EG1",
+    "departureCode": "EG1_10MAY2026",
+    "departureStartDate": "2026-05-10",
+    "departureEndDate": "2026-05-23",
+    "originalPrice": 3651,
+    "discountedPrice": 3651,
+    "capacity": 14,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "KE1",
+    "departureCode": "KE1_11MAY2026",
+    "departureStartDate": "2026-05-11",
+    "departureEndDate": "2026-05-24",
+    "originalPrice": 3256,
+    "discountedPrice": 3256,
+    "capacity": 13,
+    "occupancy": 6
+  },
+  {
+    "tourCode": "PE1",
+    "departureCode": "PE1_11MAY2026",
+    "departureStartDate": "2026-05-11",
+    "departureEndDate": "2026-05-25",
+    "originalPrice": 3116,
+    "discountedPrice": 3116,
+    "capacity": 13,
+    "occupancy": 3
+  },
+  {
+    "tourCode": "IN1",
+    "departureCode": "IN1_11MAY2026",
+    "departureStartDate": "2026-05-11",
+    "departureEndDate": "2026-05-24",
+    "originalPrice": 3116,
+    "discountedPrice": 3116,
+    "capacity": 11,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "EG1",
+    "departureCode": "EG1_12MAY2026",
+    "departureStartDate": "2026-05-12",
+    "departureEndDate": "2026-05-27",
+    "originalPrice": 2896,
+    "discountedPrice": 2896,
+    "capacity": 11,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "GR1",
+    "departureCode": "GR1_12MAY2026",
+    "departureStartDate": "2026-05-12",
+    "departureEndDate": "2026-05-26",
+    "originalPrice": 3176,
+    "discountedPrice": 3176,
+    "capacity": 10,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "MX1",
+    "departureCode": "MX1_12MAY2026",
+    "departureStartDate": "2026-05-12",
+    "departureEndDate": "2026-05-25",
+    "originalPrice": 3627,
+    "discountedPrice": 3627,
+    "capacity": 14,
+    "occupancy": 7
+  },
+  {
+    "tourCode": "GR1",
+    "departureCode": "GR1_13MAY2026",
+    "departureStartDate": "2026-05-13",
+    "departureEndDate": "2026-05-26",
+    "originalPrice": 2556,
+    "discountedPrice": 2556,
+    "capacity": 13,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "PE1",
+    "departureCode": "PE1_13MAY2026",
+    "departureStartDate": "2026-05-13",
+    "departureEndDate": "2026-05-26",
+    "originalPrice": 2968,
+    "discountedPrice": 2968,
+    "capacity": 12,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "IC1",
+    "departureCode": "IC1_14MAY2026",
+    "departureStartDate": "2026-05-13",
+    "departureEndDate": "2026-05-28",
+    "originalPrice": 2919,
+    "discountedPrice": 2919,
+    "capacity": 12,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "GR1",
+    "departureCode": "GR1_15MAY2026",
+    "departureStartDate": "2026-05-15",
+    "departureEndDate": "2026-05-28",
+    "originalPrice": 3260,
+    "discountedPrice": 3260,
+    "capacity": 14,
+    "occupancy": 1
+  },
+  {
+    "tourCode": "MX1",
+    "departureCode": "MX1_17MAY2026",
+    "departureStartDate": "2026-05-17",
+    "departureEndDate": "2026-05-31",
+    "originalPrice": 3676,
+    "discountedPrice": 3676,
+    "capacity": 10,
+    "occupancy": 10
+  },
+  {
+    "tourCode": "MX1",
+    "departureCode": "MX1_17MAY2026",
+    "departureStartDate": "2026-05-17",
+    "departureEndDate": "2026-05-31",
+    "originalPrice": 2723,
+    "discountedPrice": 2723,
+    "capacity": 11,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "IC1",
+    "departureCode": "IC1_18MAY2026",
+    "departureStartDate": "2026-05-18",
+    "departureEndDate": "2026-05-31",
+    "originalPrice": 3234,
+    "discountedPrice": 3234,
+    "capacity": 14,
+    "occupancy": 5
+  },
+  {
+    "tourCode": "PE1",
+    "departureCode": "PE1_18MAY2026",
+    "departureStartDate": "2026-05-18",
+    "departureEndDate": "2026-06-02",
+    "originalPrice": 3114,
+    "discountedPrice": 3114,
+    "capacity": 13,
+    "occupancy": 10
+  },
+  {
+    "tourCode": "JP2",
+    "departureCode": "JP2_18MAY2026",
+    "departureStartDate": "2026-05-18",
+    "departureEndDate": "2026-06-01",
+    "originalPrice": 3035,
+    "discountedPrice": 3035,
+    "capacity": 11,
+    "occupancy": 1
+  },
+  {
+    "tourCode": "NZ1",
+    "departureCode": "NZ1_20MAY2026",
+    "departureStartDate": "2026-05-20",
+    "departureEndDate": "2026-06-02",
+    "originalPrice": 3152,
+    "discountedPrice": 3152,
+    "capacity": 10,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "TH1",
+    "departureCode": "TH1_21MAY2026",
+    "departureStartDate": "2026-05-21",
+    "departureEndDate": "2026-06-05",
+    "originalPrice": 2905,
+    "discountedPrice": 2905,
+    "capacity": 14,
+    "occupancy": 4
+  },
+  {
+    "tourCode": "JP2",
+    "departureCode": "JP2_22MAY2026",
+    "departureStartDate": "2026-05-22",
+    "departureEndDate": "2026-06-06",
+    "originalPrice": 3753,
+    "discountedPrice": 3753,
+    "capacity": 13,
+    "occupancy": 10
+  },
+  {
+    "tourCode": "SA1",
+    "departureCode": "SA1_22MAY2026",
+    "departureStartDate": "2026-05-22",
+    "departureEndDate": "2026-06-04",
+    "originalPrice": 3061,
+    "discountedPrice": 3061,
+    "capacity": 14,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "MX1",
+    "departureCode": "MX1_22MAY2026",
+    "departureStartDate": "2026-05-22",
+    "departureEndDate": "2026-06-06",
+    "originalPrice": 2748,
+    "discountedPrice": 2748,
+    "capacity": 12,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "KE1",
+    "departureCode": "KE1_22MAY2026",
+    "departureStartDate": "2026-05-22",
+    "departureEndDate": "2026-06-06",
+    "originalPrice": 2566,
+    "discountedPrice": 2566,
+    "capacity": 11,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "TH1",
+    "departureCode": "TH1_24MAY2026",
+    "departureStartDate": "2026-05-23",
+    "departureEndDate": "2026-06-05",
+    "originalPrice": 3134,
+    "discountedPrice": 3134,
+    "capacity": 11,
+    "occupancy": 4
+  },
+  {
+    "tourCode": "KE1",
+    "departureCode": "KE1_23MAY2026",
+    "departureStartDate": "2026-05-23",
+    "departureEndDate": "2026-06-06",
+    "originalPrice": 2997,
+    "discountedPrice": 2997,
+    "capacity": 12,
+    "occupancy": 0
+  },
+  {
+    "tourCode": "EG1",
+    "departureCode": "EG1_23MAY2026",
+    "departureStartDate": "2026-05-23",
+    "departureEndDate": "2026-06-07",
+    "originalPrice": 3710,
+    "discountedPrice": 3710,
+    "capacity": 14,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "AR1",
+    "departureCode": "AR1_23MAY2026",
+    "departureStartDate": "2026-05-23",
+    "departureEndDate": "2026-06-05",
+    "originalPrice": 3345,
+    "discountedPrice": 3345,
+    "capacity": 11,
+    "occupancy": 7
+  },
+  {
+    "tourCode": "KE1",
+    "departureCode": "KE1_24MAY2026",
+    "departureStartDate": "2026-05-24",
+    "departureEndDate": "2026-06-07",
+    "originalPrice": 3799,
+    "discountedPrice": 3799,
+    "capacity": 13,
+    "occupancy": 7
+  },
+  {
+    "tourCode": "VI1",
+    "departureCode": "VI1_25MAY2026",
+    "departureStartDate": "2026-05-25",
+    "departureEndDate": "2026-06-09",
+    "originalPrice": 3579,
+    "discountedPrice": 3579,
+    "capacity": 13,
+    "occupancy": 0
+  },
+  {
+    "tourCode": "SA1",
+    "departureCode": "SA1_26MAY2026",
+    "departureStartDate": "2026-05-26",
+    "departureEndDate": "2026-06-08",
+    "originalPrice": 2588,
+    "discountedPrice": 2588,
+    "capacity": 14,
+    "occupancy": 10
+  },
+  {
+    "tourCode": "CR1",
+    "departureCode": "CR1_26MAY2026",
+    "departureStartDate": "2026-05-26",
+    "departureEndDate": "2026-06-09",
+    "originalPrice": 2843,
+    "discountedPrice": 2843,
+    "capacity": 10,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "TH1",
+    "departureCode": "TH1_26MAY2026",
+    "departureStartDate": "2026-05-26",
+    "departureEndDate": "2026-06-08",
+    "originalPrice": 3581,
+    "discountedPrice": 3581,
+    "capacity": 12,
+    "occupancy": 10
+  },
+  {
+    "tourCode": "IN1",
+    "departureCode": "IN1_27MAY2026",
+    "departureStartDate": "2026-05-27",
+    "departureEndDate": "2026-06-09",
+    "originalPrice": 3451,
+    "discountedPrice": 3451,
+    "capacity": 10,
+    "occupancy": 1
+  },
+  {
+    "tourCode": "EG1",
+    "departureCode": "EG1_27MAY2026",
+    "departureStartDate": "2026-05-27",
+    "departureEndDate": "2026-06-10",
+    "originalPrice": 2894,
+    "discountedPrice": 2894,
+    "capacity": 12,
+    "occupancy": 4
+  },
+  {
+    "tourCode": "KE1",
+    "departureCode": "KE1_28MAY2026",
+    "departureStartDate": "2026-05-28",
+    "departureEndDate": "2026-06-11",
+    "originalPrice": 2535,
+    "discountedPrice": 2535,
+    "capacity": 12,
+    "occupancy": 0
+  },
+  {
+    "tourCode": "TH1",
+    "departureCode": "TH1_29MAY2026",
+    "departureStartDate": "2026-05-28",
+    "departureEndDate": "2026-06-12",
+    "originalPrice": 3211,
+    "discountedPrice": 3211,
+    "capacity": 13,
+    "occupancy": 5
+  },
+  {
+    "tourCode": "JP2",
+    "departureCode": "JP2_28MAY2026",
+    "departureStartDate": "2026-05-28",
+    "departureEndDate": "2026-06-10",
+    "originalPrice": 3186,
+    "discountedPrice": 3186,
+    "capacity": 10,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "EG1",
+    "departureCode": "EG1_28MAY2026",
+    "departureStartDate": "2026-05-28",
+    "departureEndDate": "2026-06-11",
+    "originalPrice": 2505,
+    "discountedPrice": 2505,
+    "capacity": 14,
+    "occupancy": 7
+  },
+  {
+    "tourCode": "IC1",
+    "departureCode": "IC1_29MAY2026",
+    "departureStartDate": "2026-05-29",
+    "departureEndDate": "2026-06-13",
+    "originalPrice": 2921,
+    "discountedPrice": 2921,
+    "capacity": 13,
+    "occupancy": 1
+  },
+  {
+    "tourCode": "TH1",
+    "departureCode": "TH1_30MAY2026",
+    "departureStartDate": "2026-05-30",
+    "departureEndDate": "2026-06-12",
+    "originalPrice": 3500,
+    "discountedPrice": 3500,
+    "capacity": 12,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "IN1",
+    "departureCode": "IN1_31MAY2026",
+    "departureStartDate": "2026-05-31",
+    "departureEndDate": "2026-06-14",
+    "originalPrice": 2869,
+    "discountedPrice": 2869,
+    "capacity": 14,
+    "occupancy": 10
+  },
+  {
+    "tourCode": "IN1",
+    "departureCode": "IN1_31MAY2026",
+    "departureStartDate": "2026-05-31",
+    "departureEndDate": "2026-06-15",
+    "originalPrice": 3522,
+    "discountedPrice": 3522,
+    "capacity": 10,
+    "occupancy": 0
+  },
+  {
+    "tourCode": "MX1",
+    "departureCode": "MX1_1JUN2026",
+    "departureStartDate": "2026-06-01",
+    "departureEndDate": "2026-06-14",
+    "originalPrice": 2762,
+    "discountedPrice": 2762,
+    "capacity": 10,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "CO1",
+    "departureCode": "CO1_1JUN2026",
+    "departureStartDate": "2026-06-01",
+    "departureEndDate": "2026-06-15",
+    "originalPrice": 2781,
+    "discountedPrice": 2781,
+    "capacity": 13,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "SA1",
+    "departureCode": "SA1_1JUN2026",
+    "departureStartDate": "2026-06-01",
+    "departureEndDate": "2026-06-16",
+    "originalPrice": 3528,
+    "discountedPrice": 3528,
+    "capacity": 14,
+    "occupancy": 1
+  },
+  {
+    "tourCode": "GR1",
+    "departureCode": "GR1_2JUN2026",
+    "departureStartDate": "2026-06-02",
+    "departureEndDate": "2026-06-15",
+    "originalPrice": 3756,
+    "discountedPrice": 3756,
+    "capacity": 12,
+    "occupancy": 1
+  },
+  {
+    "tourCode": "SA1",
+    "departureCode": "SA1_2JUN2026",
+    "departureStartDate": "2026-06-02",
+    "departureEndDate": "2026-06-16",
+    "originalPrice": 3162,
+    "discountedPrice": 3162,
+    "capacity": 13,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "AR1",
+    "departureCode": "AR1_4JUN2026",
+    "departureStartDate": "2026-06-04",
+    "departureEndDate": "2026-06-17",
+    "originalPrice": 2650,
+    "discountedPrice": 2650,
+    "capacity": 13,
+    "occupancy": 3
+  },
+  {
+    "tourCode": "NZ1",
+    "departureCode": "NZ1_6JUN2026",
+    "departureStartDate": "2026-06-06",
+    "departureEndDate": "2026-06-21",
+    "originalPrice": 2662,
+    "discountedPrice": 2662,
+    "capacity": 13,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "GR1",
+    "departureCode": "GR1_6JUN2026",
+    "departureStartDate": "2026-06-06",
+    "departureEndDate": "2026-06-20",
+    "originalPrice": 3596,
+    "discountedPrice": 3596,
+    "capacity": 14,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "CR1",
+    "departureCode": "CR1_6JUN2026",
+    "departureStartDate": "2026-06-06",
+    "departureEndDate": "2026-06-19",
+    "originalPrice": 3219,
+    "discountedPrice": 3219,
+    "capacity": 10,
+    "occupancy": 6
+  },
+  {
+    "tourCode": "TH1",
+    "departureCode": "TH1_6JUN2026",
+    "departureStartDate": "2026-06-06",
+    "departureEndDate": "2026-06-20",
+    "originalPrice": 3618,
+    "discountedPrice": 3618,
+    "capacity": 10,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "PE1",
+    "departureCode": "PE1_6JUN2026",
+    "departureStartDate": "2026-06-06",
+    "departureEndDate": "2026-06-20",
+    "originalPrice": 3611,
+    "discountedPrice": 3611,
+    "capacity": 13,
+    "occupancy": 1
+  },
+  {
+    "tourCode": "AR1",
+    "departureCode": "AR1_7JUN2026",
+    "departureStartDate": "2026-06-07",
+    "departureEndDate": "2026-06-21",
+    "originalPrice": 2624,
+    "discountedPrice": 2624,
+    "capacity": 10,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "CR1",
+    "departureCode": "CR1_7JUN2026",
+    "departureStartDate": "2026-06-07",
+    "departureEndDate": "2026-06-20",
+    "originalPrice": 3491,
+    "discountedPrice": 3491,
+    "capacity": 13,
+    "occupancy": 0
+  },
+  {
+    "tourCode": "GR1",
+    "departureCode": "GR1_8JUN2026",
+    "departureStartDate": "2026-06-08",
+    "departureEndDate": "2026-06-22",
+    "originalPrice": 2561,
+    "discountedPrice": 2561,
+    "capacity": 10,
+    "occupancy": 4
+  },
+  {
+    "tourCode": "TH1",
+    "departureCode": "TH1_8JUN2026",
+    "departureStartDate": "2026-06-08",
+    "departureEndDate": "2026-06-23",
+    "originalPrice": 2779,
+    "discountedPrice": 2779,
+    "capacity": 11,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "GR1",
+    "departureCode": "GR1_8JUN2026",
+    "departureStartDate": "2026-06-08",
+    "departureEndDate": "2026-06-23",
+    "originalPrice": 2930,
+    "discountedPrice": 2930,
+    "capacity": 12,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "TH1",
+    "departureCode": "TH1_9JUN2026",
+    "departureStartDate": "2026-06-08",
+    "departureEndDate": "2026-06-23",
+    "originalPrice": 2991,
+    "discountedPrice": 2991,
+    "capacity": 10,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "KE1",
+    "departureCode": "KE1_11JUN2026",
+    "departureStartDate": "2026-06-11",
+    "departureEndDate": "2026-06-24",
+    "originalPrice": 2956,
+    "discountedPrice": 2956,
+    "capacity": 14,
+    "occupancy": 5
+  },
+  {
+    "tourCode": "VI1",
+    "departureCode": "VI1_11JUN2026",
+    "departureStartDate": "2026-06-11",
+    "departureEndDate": "2026-06-25",
+    "originalPrice": 2515,
+    "discountedPrice": 2515,
+    "capacity": 10,
+    "occupancy": 6
+  },
+  {
+    "tourCode": "MX1",
+    "departureCode": "MX1_11JUN2026",
+    "departureStartDate": "2026-06-11",
+    "departureEndDate": "2026-06-26",
+    "originalPrice": 3427,
+    "discountedPrice": 3427,
+    "capacity": 11,
+    "occupancy": 5
+  },
+  {
+    "tourCode": "IC1",
+    "departureCode": "IC1_11JUN2026",
+    "departureStartDate": "2026-06-11",
+    "departureEndDate": "2026-06-25",
+    "originalPrice": 2528,
+    "discountedPrice": 2528,
+    "capacity": 12,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "JP2",
+    "departureCode": "JP2_14JUN2026",
+    "departureStartDate": "2026-06-14",
+    "departureEndDate": "2026-06-27",
+    "originalPrice": 3116,
+    "discountedPrice": 3116,
+    "capacity": 11,
+    "occupancy": 6
+  },
+  {
+    "tourCode": "JP2",
+    "departureCode": "JP2_16JUN2026",
+    "departureStartDate": "2026-06-16",
+    "departureEndDate": "2026-07-01",
+    "originalPrice": 3339,
+    "discountedPrice": 3339,
+    "capacity": 11,
+    "occupancy": 6
+  },
+  {
+    "tourCode": "VI1",
+    "departureCode": "VI1_17JUN2026",
+    "departureStartDate": "2026-06-17",
+    "departureEndDate": "2026-06-30",
+    "originalPrice": 3573,
+    "discountedPrice": 3573,
+    "capacity": 13,
+    "occupancy": 5
+  },
+  {
+    "tourCode": "KE1",
+    "departureCode": "KE1_17JUN2026",
+    "departureStartDate": "2026-06-17",
+    "departureEndDate": "2026-06-30",
+    "originalPrice": 2849,
+    "discountedPrice": 2849,
+    "capacity": 12,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "IN1",
+    "departureCode": "IN1_17JUN2026",
+    "departureStartDate": "2026-06-17",
+    "departureEndDate": "2026-07-01",
+    "originalPrice": 2597,
+    "discountedPrice": 2597,
+    "capacity": 10,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "TH1",
+    "departureCode": "TH1_17JUN2026",
+    "departureStartDate": "2026-06-17",
+    "departureEndDate": "2026-07-02",
+    "originalPrice": 2916,
+    "discountedPrice": 2916,
+    "capacity": 14,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "IC1",
+    "departureCode": "IC1_18JUN2026",
+    "departureStartDate": "2026-06-18",
+    "departureEndDate": "2026-07-02",
+    "originalPrice": 2803,
+    "discountedPrice": 2803,
+    "capacity": 10,
+    "occupancy": 10
+  },
+  {
+    "tourCode": "IN1",
+    "departureCode": "IN1_18JUN2026",
+    "departureStartDate": "2026-06-18",
+    "departureEndDate": "2026-07-01",
+    "originalPrice": 3244,
+    "discountedPrice": 3244,
+    "capacity": 11,
+    "occupancy": 5
+  },
+  {
+    "tourCode": "KE1",
+    "departureCode": "KE1_18JUN2026",
+    "departureStartDate": "2026-06-18",
+    "departureEndDate": "2026-07-01",
+    "originalPrice": 3706,
+    "discountedPrice": 3706,
+    "capacity": 10,
+    "occupancy": 6
+  },
+  {
+    "tourCode": "EG1",
+    "departureCode": "EG1_18JUN2026",
+    "departureStartDate": "2026-06-18",
+    "departureEndDate": "2026-07-01",
+    "originalPrice": 2636,
+    "discountedPrice": 2636,
+    "capacity": 10,
+    "occupancy": 1
+  },
+  {
+    "tourCode": "CO1",
+    "departureCode": "CO1_18JUN2026",
+    "departureStartDate": "2026-06-18",
+    "departureEndDate": "2026-07-03",
+    "originalPrice": 2610,
+    "discountedPrice": 2610,
+    "capacity": 12,
+    "occupancy": 6
+  },
+  {
+    "tourCode": "VI1",
+    "departureCode": "VI1_20JUN2026",
+    "departureStartDate": "2026-06-20",
+    "departureEndDate": "2026-07-03",
+    "originalPrice": 3286,
+    "discountedPrice": 3286,
+    "capacity": 12,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "SA1",
+    "departureCode": "SA1_21JUN2026",
+    "departureStartDate": "2026-06-21",
+    "departureEndDate": "2026-07-05",
+    "originalPrice": 3730,
+    "discountedPrice": 3730,
+    "capacity": 11,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "MX1",
+    "departureCode": "MX1_21JUN2026",
+    "departureStartDate": "2026-06-21",
+    "departureEndDate": "2026-07-05",
+    "originalPrice": 3145,
+    "discountedPrice": 3145,
+    "capacity": 11,
+    "occupancy": 0
+  },
+  {
+    "tourCode": "IN1",
+    "departureCode": "IN1_22JUN2026",
+    "departureStartDate": "2026-06-22",
+    "departureEndDate": "2026-07-07",
+    "originalPrice": 3768,
+    "discountedPrice": 3768,
+    "capacity": 11,
+    "occupancy": 4
+  },
+  {
+    "tourCode": "GR1",
+    "departureCode": "GR1_22JUN2026",
+    "departureStartDate": "2026-06-22",
+    "departureEndDate": "2026-07-06",
+    "originalPrice": 3182,
+    "discountedPrice": 3182,
+    "capacity": 10,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "SA1",
+    "departureCode": "SA1_22JUN2026",
+    "departureStartDate": "2026-06-22",
+    "departureEndDate": "2026-07-05",
+    "originalPrice": 3114,
+    "discountedPrice": 3114,
+    "capacity": 13,
+    "occupancy": 0
+  },
+  {
+    "tourCode": "EG1",
+    "departureCode": "EG1_22JUN2026",
+    "departureStartDate": "2026-06-22",
+    "departureEndDate": "2026-07-05",
+    "originalPrice": 3071,
+    "discountedPrice": 3071,
+    "capacity": 13,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "SA1",
+    "departureCode": "SA1_22JUN2026",
+    "departureStartDate": "2026-06-22",
+    "departureEndDate": "2026-07-06",
+    "originalPrice": 2731,
+    "discountedPrice": 2731,
+    "capacity": 12,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "JP2",
+    "departureCode": "JP2_23JUN2026",
+    "departureStartDate": "2026-06-23",
+    "departureEndDate": "2026-07-07",
+    "originalPrice": 2642,
+    "discountedPrice": 2642,
+    "capacity": 10,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "EG1",
+    "departureCode": "EG1_24JUN2026",
+    "departureStartDate": "2026-06-24",
+    "departureEndDate": "2026-07-07",
+    "originalPrice": 3095,
+    "discountedPrice": 3095,
+    "capacity": 13,
+    "occupancy": 0
+  },
+  {
+    "tourCode": "CR1",
+    "departureCode": "CR1_24JUN2026",
+    "departureStartDate": "2026-06-24",
+    "departureEndDate": "2026-07-08",
+    "originalPrice": 3709,
+    "discountedPrice": 3709,
+    "capacity": 14,
+    "occupancy": 5
+  },
+  {
+    "tourCode": "SA1",
+    "departureCode": "SA1_24JUN2026",
+    "departureStartDate": "2026-06-24",
+    "departureEndDate": "2026-07-09",
+    "originalPrice": 3184,
+    "discountedPrice": 3184,
+    "capacity": 11,
+    "occupancy": 7
+  },
+  {
+    "tourCode": "VI1",
+    "departureCode": "VI1_25JUN2026",
+    "departureStartDate": "2026-06-25",
+    "departureEndDate": "2026-07-09",
+    "originalPrice": 3716,
+    "discountedPrice": 3716,
+    "capacity": 14,
+    "occupancy": 7
+  },
+  {
+    "tourCode": "IN1",
+    "departureCode": "IN1_25JUN2026",
+    "departureStartDate": "2026-06-25",
+    "departureEndDate": "2026-07-08",
+    "originalPrice": 2807,
+    "discountedPrice": 2807,
+    "capacity": 10,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "NZ1",
+    "departureCode": "NZ1_25JUN2026",
+    "departureStartDate": "2026-06-25",
+    "departureEndDate": "2026-07-10",
+    "originalPrice": 3021,
+    "discountedPrice": 3021,
+    "capacity": 10,
+    "occupancy": 5
+  },
+  {
+    "tourCode": "NZ1",
+    "departureCode": "NZ1_25JUN2026",
+    "departureStartDate": "2026-06-25",
+    "departureEndDate": "2026-07-09",
+    "originalPrice": 3024,
+    "discountedPrice": 3024,
+    "capacity": 11,
+    "occupancy": 1
+  },
+  {
+    "tourCode": "PE1",
+    "departureCode": "PE1_26JUN2026",
+    "departureStartDate": "2026-06-26",
+    "departureEndDate": "2026-07-11",
+    "originalPrice": 3605,
+    "discountedPrice": 3605,
+    "capacity": 14,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "TH1",
+    "departureCode": "TH1_26JUN2026",
+    "departureStartDate": "2026-06-26",
+    "departureEndDate": "2026-07-11",
+    "originalPrice": 2698,
+    "discountedPrice": 2698,
+    "capacity": 11,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "VI1",
+    "departureCode": "VI1_26JUN2026",
+    "departureStartDate": "2026-06-26",
+    "departureEndDate": "2026-07-10",
+    "originalPrice": 3225,
+    "discountedPrice": 3225,
+    "capacity": 11,
+    "occupancy": 0
+  },
+  {
+    "tourCode": "GR1",
+    "departureCode": "GR1_26JUN2026",
+    "departureStartDate": "2026-06-26",
+    "departureEndDate": "2026-07-09",
+    "originalPrice": 3559,
+    "discountedPrice": 3559,
+    "capacity": 10,
+    "occupancy": 0
+  },
+  {
+    "tourCode": "IC1",
+    "departureCode": "IC1_27JUN2026",
+    "departureStartDate": "2026-06-27",
+    "departureEndDate": "2026-07-11",
+    "originalPrice": 2762,
+    "discountedPrice": 2762,
+    "capacity": 14,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "AR1",
+    "departureCode": "AR1_28JUN2026",
+    "departureStartDate": "2026-06-28",
+    "departureEndDate": "2026-07-11",
+    "originalPrice": 2898,
+    "discountedPrice": 2898,
+    "capacity": 14,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "NZ1",
+    "departureCode": "NZ1_28JUN2026",
+    "departureStartDate": "2026-06-28",
+    "departureEndDate": "2026-07-12",
+    "originalPrice": 3792,
+    "discountedPrice": 3792,
+    "capacity": 10,
+    "occupancy": 3
+  },
+  {
+    "tourCode": "JP2",
+    "departureCode": "JP2_28JUN2026",
+    "departureStartDate": "2026-06-28",
+    "departureEndDate": "2026-07-12",
+    "originalPrice": 3216,
+    "discountedPrice": 3216,
+    "capacity": 11,
+    "occupancy": 10
+  },
+  {
+    "tourCode": "CR1",
+    "departureCode": "CR1_28JUN2026",
+    "departureStartDate": "2026-06-28",
+    "departureEndDate": "2026-07-12",
+    "originalPrice": 3196,
+    "discountedPrice": 3196,
+    "capacity": 12,
+    "occupancy": 10
+  },
+  {
+    "tourCode": "PE1",
+    "departureCode": "PE1_29JUN2026",
+    "departureStartDate": "2026-06-28",
+    "departureEndDate": "2026-07-13",
+    "originalPrice": 2952,
+    "discountedPrice": 2952,
+    "capacity": 13,
+    "occupancy": 7
+  },
+  {
+    "tourCode": "CR1",
+    "departureCode": "CR1_30JUN2026",
+    "departureStartDate": "2026-06-30",
+    "departureEndDate": "2026-07-14",
+    "originalPrice": 2914,
+    "discountedPrice": 2914,
+    "capacity": 14,
+    "occupancy": 7
+  },
+  {
+    "tourCode": "CO1",
+    "departureCode": "CO1_30JUN2026",
+    "departureStartDate": "2026-06-30",
+    "departureEndDate": "2026-07-13",
+    "originalPrice": 3426,
+    "discountedPrice": 3426,
+    "capacity": 12,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "TH1",
+    "departureCode": "TH1_1JUL2026",
+    "departureStartDate": "2026-07-01",
+    "departureEndDate": "2026-07-15",
+    "originalPrice": 2731,
+    "discountedPrice": 2731,
+    "capacity": 10,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "KE1",
+    "departureCode": "KE1_1JUL2026",
+    "departureStartDate": "2026-07-01",
+    "departureEndDate": "2026-07-14",
+    "originalPrice": 3554,
+    "discountedPrice": 3554,
+    "capacity": 10,
+    "occupancy": 0
+  },
+  {
+    "tourCode": "GR1",
+    "departureCode": "GR1_2JUL2026",
+    "departureStartDate": "2026-07-01",
+    "departureEndDate": "2026-07-14",
+    "originalPrice": 2971,
+    "discountedPrice": 2971,
+    "capacity": 13,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "KE1",
+    "departureCode": "KE1_1JUL2026",
+    "departureStartDate": "2026-07-01",
+    "departureEndDate": "2026-07-16",
+    "originalPrice": 3198,
+    "discountedPrice": 3198,
+    "capacity": 10,
+    "occupancy": 7
+  },
+  {
+    "tourCode": "CR1",
+    "departureCode": "CR1_2JUL2026",
+    "departureStartDate": "2026-07-02",
+    "departureEndDate": "2026-07-16",
+    "originalPrice": 3746,
+    "discountedPrice": 3746,
+    "capacity": 13,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "VI1",
+    "departureCode": "VI1_2JUL2026",
+    "departureStartDate": "2026-07-02",
+    "departureEndDate": "2026-07-16",
+    "originalPrice": 3432,
+    "discountedPrice": 3432,
+    "capacity": 11,
+    "occupancy": 6
+  },
+  {
+    "tourCode": "VI1",
+    "departureCode": "VI1_2JUL2026",
+    "departureStartDate": "2026-07-02",
+    "departureEndDate": "2026-07-17",
+    "originalPrice": 3725,
+    "discountedPrice": 3725,
+    "capacity": 13,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "IC1",
+    "departureCode": "IC1_5JUL2026",
+    "departureStartDate": "2026-07-05",
+    "departureEndDate": "2026-07-20",
+    "originalPrice": 2999,
+    "discountedPrice": 2999,
+    "capacity": 13,
+    "occupancy": 5
+  },
+  {
+    "tourCode": "IC1",
+    "departureCode": "IC1_6JUL2026",
+    "departureStartDate": "2026-07-06",
+    "departureEndDate": "2026-07-21",
+    "originalPrice": 2821,
+    "discountedPrice": 2821,
+    "capacity": 11,
+    "occupancy": 1
+  },
+  {
+    "tourCode": "MX1",
+    "departureCode": "MX1_7JUL2026",
+    "departureStartDate": "2026-07-07",
+    "departureEndDate": "2026-07-20",
+    "originalPrice": 3519,
+    "discountedPrice": 3519,
+    "capacity": 13,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "EG1",
+    "departureCode": "EG1_7JUL2026",
+    "departureStartDate": "2026-07-07",
+    "departureEndDate": "2026-07-22",
+    "originalPrice": 3380,
+    "discountedPrice": 3380,
+    "capacity": 13,
+    "occupancy": 0
+  },
+  {
+    "tourCode": "IC1",
+    "departureCode": "IC1_7JUL2026",
+    "departureStartDate": "2026-07-07",
+    "departureEndDate": "2026-07-22",
+    "originalPrice": 2616,
+    "discountedPrice": 2616,
+    "capacity": 12,
+    "occupancy": 3
+  },
+  {
+    "tourCode": "JP2",
+    "departureCode": "JP2_10JUL2026",
+    "departureStartDate": "2026-07-10",
+    "departureEndDate": "2026-07-25",
+    "originalPrice": 3176,
+    "discountedPrice": 3176,
+    "capacity": 11,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "CO1",
+    "departureCode": "CO1_11JUL2026",
+    "departureStartDate": "2026-07-11",
+    "departureEndDate": "2026-07-25",
+    "originalPrice": 3426,
+    "discountedPrice": 3426,
+    "capacity": 12,
+    "occupancy": 6
+  },
+  {
+    "tourCode": "EG1",
+    "departureCode": "EG1_12JUL2026",
+    "departureStartDate": "2026-07-11",
+    "departureEndDate": "2026-07-24",
+    "originalPrice": 2800,
+    "discountedPrice": 2800,
+    "capacity": 12,
+    "occupancy": 4
+  },
+  {
+    "tourCode": "NZ1",
+    "departureCode": "NZ1_11JUL2026",
+    "departureStartDate": "2026-07-11",
+    "departureEndDate": "2026-07-26",
+    "originalPrice": 2526,
+    "discountedPrice": 2526,
+    "capacity": 14,
+    "occupancy": 4
+  },
+  {
+    "tourCode": "IC1",
+    "departureCode": "IC1_11JUL2026",
+    "departureStartDate": "2026-07-11",
+    "departureEndDate": "2026-07-25",
+    "originalPrice": 3454,
+    "discountedPrice": 3454,
+    "capacity": 13,
+    "occupancy": 5
+  },
+  {
+    "tourCode": "KE1",
+    "departureCode": "KE1_11JUL2026",
+    "departureStartDate": "2026-07-11",
+    "departureEndDate": "2026-07-24",
+    "originalPrice": 3157,
+    "discountedPrice": 3157,
+    "capacity": 14,
+    "occupancy": 4
+  },
+  {
+    "tourCode": "AR1",
+    "departureCode": "AR1_12JUL2026",
+    "departureStartDate": "2026-07-12",
+    "departureEndDate": "2026-07-25",
+    "originalPrice": 2735,
+    "discountedPrice": 2735,
+    "capacity": 11,
+    "occupancy": 4
+  },
+  {
+    "tourCode": "CR1",
+    "departureCode": "CR1_12JUL2026",
+    "departureStartDate": "2026-07-12",
+    "departureEndDate": "2026-07-26",
+    "originalPrice": 3192,
+    "discountedPrice": 3192,
+    "capacity": 10,
+    "occupancy": 1
+  },
+  {
+    "tourCode": "IC1",
+    "departureCode": "IC1_15JUL2026",
+    "departureStartDate": "2026-07-15",
+    "departureEndDate": "2026-07-29",
+    "originalPrice": 3332,
+    "discountedPrice": 3332,
+    "capacity": 10,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "PE1",
+    "departureCode": "PE1_16JUL2026",
+    "departureStartDate": "2026-07-16",
+    "departureEndDate": "2026-07-29",
+    "originalPrice": 3071,
+    "discountedPrice": 3071,
+    "capacity": 10,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "EG1",
+    "departureCode": "EG1_16JUL2026",
+    "departureStartDate": "2026-07-16",
+    "departureEndDate": "2026-07-30",
+    "originalPrice": 3328,
+    "discountedPrice": 3328,
+    "capacity": 14,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "TH1",
+    "departureCode": "TH1_17JUL2026",
+    "departureStartDate": "2026-07-17",
+    "departureEndDate": "2026-07-30",
+    "originalPrice": 2866,
+    "discountedPrice": 2866,
+    "capacity": 13,
+    "occupancy": 0
+  },
+  {
+    "tourCode": "MX1",
+    "departureCode": "MX1_17JUL2026",
+    "departureStartDate": "2026-07-17",
+    "departureEndDate": "2026-07-30",
+    "originalPrice": 3434,
+    "discountedPrice": 3434,
+    "capacity": 12,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "IN1",
+    "departureCode": "IN1_17JUL2026",
+    "departureStartDate": "2026-07-17",
+    "departureEndDate": "2026-07-30",
+    "originalPrice": 3217,
+    "discountedPrice": 3217,
+    "capacity": 10,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "EG1",
+    "departureCode": "EG1_18JUL2026",
+    "departureStartDate": "2026-07-18",
+    "departureEndDate": "2026-07-31",
+    "originalPrice": 3639,
+    "discountedPrice": 3639,
+    "capacity": 13,
+    "occupancy": 7
+  },
+  {
+    "tourCode": "EG1",
+    "departureCode": "EG1_18JUL2026",
+    "departureStartDate": "2026-07-18",
+    "departureEndDate": "2026-07-31",
+    "originalPrice": 3206,
+    "discountedPrice": 3206,
+    "capacity": 12,
+    "occupancy": 6
+  },
+  {
+    "tourCode": "GR1",
+    "departureCode": "GR1_19JUL2026",
+    "departureStartDate": "2026-07-19",
+    "departureEndDate": "2026-08-03",
+    "originalPrice": 3459,
+    "discountedPrice": 3459,
+    "capacity": 10,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "GR1",
+    "departureCode": "GR1_19JUL2026",
+    "departureStartDate": "2026-07-19",
+    "departureEndDate": "2026-08-01",
+    "originalPrice": 3182,
+    "discountedPrice": 3182,
+    "capacity": 12,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "VI1",
+    "departureCode": "VI1_19JUL2026",
+    "departureStartDate": "2026-07-19",
+    "departureEndDate": "2026-08-01",
+    "originalPrice": 2973,
+    "discountedPrice": 2973,
+    "capacity": 12,
+    "occupancy": 7
+  },
+  {
+    "tourCode": "MX1",
+    "departureCode": "MX1_20JUL2026",
+    "departureStartDate": "2026-07-20",
+    "departureEndDate": "2026-08-03",
+    "originalPrice": 3611,
+    "discountedPrice": 3611,
+    "capacity": 10,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "IN1",
+    "departureCode": "IN1_21JUL2026",
+    "departureStartDate": "2026-07-20",
+    "departureEndDate": "2026-08-03",
+    "originalPrice": 2966,
+    "discountedPrice": 2966,
+    "capacity": 10,
+    "occupancy": 7
+  },
+  {
+    "tourCode": "NZ1",
+    "departureCode": "NZ1_21JUL2026",
+    "departureStartDate": "2026-07-21",
+    "departureEndDate": "2026-08-04",
+    "originalPrice": 2878,
+    "discountedPrice": 2878,
+    "capacity": 12,
+    "occupancy": 10
+  },
+  {
+    "tourCode": "IN1",
+    "departureCode": "IN1_22JUL2026",
+    "departureStartDate": "2026-07-21",
+    "departureEndDate": "2026-08-03",
+    "originalPrice": 3353,
+    "discountedPrice": 3353,
+    "capacity": 10,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "CR1",
+    "departureCode": "CR1_21JUL2026",
+    "departureStartDate": "2026-07-21",
+    "departureEndDate": "2026-08-03",
+    "originalPrice": 3579,
+    "discountedPrice": 3579,
+    "capacity": 12,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "AR1",
+    "departureCode": "AR1_22JUL2026",
+    "departureStartDate": "2026-07-22",
+    "departureEndDate": "2026-08-05",
+    "originalPrice": 3157,
+    "discountedPrice": 3157,
+    "capacity": 14,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "IC1",
+    "departureCode": "IC1_24JUL2026",
+    "departureStartDate": "2026-07-24",
+    "departureEndDate": "2026-08-06",
+    "originalPrice": 3692,
+    "discountedPrice": 3692,
+    "capacity": 11,
+    "occupancy": 4
+  },
+  {
+    "tourCode": "CR1",
+    "departureCode": "CR1_25JUL2026",
+    "departureStartDate": "2026-07-25",
+    "departureEndDate": "2026-08-08",
+    "originalPrice": 2656,
+    "discountedPrice": 2656,
+    "capacity": 12,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "JP2",
+    "departureCode": "JP2_25JUL2026",
+    "departureStartDate": "2026-07-25",
+    "departureEndDate": "2026-08-07",
+    "originalPrice": 3205,
+    "discountedPrice": 3205,
+    "capacity": 13,
+    "occupancy": 3
+  },
+  {
+    "tourCode": "SA1",
+    "departureCode": "SA1_25JUL2026",
+    "departureStartDate": "2026-07-25",
+    "departureEndDate": "2026-08-07",
+    "originalPrice": 2983,
+    "discountedPrice": 2983,
+    "capacity": 13,
+    "occupancy": 5
+  },
+  {
+    "tourCode": "CO1",
+    "departureCode": "CO1_28JUL2026",
+    "departureStartDate": "2026-07-27",
+    "departureEndDate": "2026-08-09",
+    "originalPrice": 3193,
+    "discountedPrice": 3193,
+    "capacity": 10,
+    "occupancy": 3
+  },
+  {
+    "tourCode": "JP2",
+    "departureCode": "JP2_27JUL2026",
+    "departureStartDate": "2026-07-27",
+    "departureEndDate": "2026-08-10",
+    "originalPrice": 2610,
+    "discountedPrice": 2610,
+    "capacity": 12,
+    "occupancy": 10
+  },
+  {
+    "tourCode": "AR1",
+    "departureCode": "AR1_28JUL2026",
+    "departureStartDate": "2026-07-28",
+    "departureEndDate": "2026-08-10",
+    "originalPrice": 2940,
+    "discountedPrice": 2940,
+    "capacity": 11,
+    "occupancy": 7
+  },
+  {
+    "tourCode": "TH1",
+    "departureCode": "TH1_28JUL2026",
+    "departureStartDate": "2026-07-28",
+    "departureEndDate": "2026-08-12",
+    "originalPrice": 2505,
+    "discountedPrice": 2505,
+    "capacity": 14,
+    "occupancy": 6
+  },
+  {
+    "tourCode": "IC1",
+    "departureCode": "IC1_30JUL2026",
+    "departureStartDate": "2026-07-30",
+    "departureEndDate": "2026-08-14",
+    "originalPrice": 3543,
+    "discountedPrice": 3543,
+    "capacity": 13,
+    "occupancy": 5
+  },
+  {
+    "tourCode": "JP2",
+    "departureCode": "JP2_30JUL2026",
+    "departureStartDate": "2026-07-30",
+    "departureEndDate": "2026-08-13",
+    "originalPrice": 3088,
+    "discountedPrice": 3088,
+    "capacity": 13,
+    "occupancy": 3
+  },
+  {
+    "tourCode": "MX1",
+    "departureCode": "MX1_31JUL2026",
+    "departureStartDate": "2026-07-31",
+    "departureEndDate": "2026-08-14",
+    "originalPrice": 2723,
+    "discountedPrice": 2723,
+    "capacity": 11,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "JP2",
+    "departureCode": "JP2_2AUG2026",
+    "departureStartDate": "2026-08-02",
+    "departureEndDate": "2026-08-15",
+    "originalPrice": 3292,
+    "discountedPrice": 3292,
+    "capacity": 13,
+    "occupancy": 7
+  },
+  {
+    "tourCode": "KE1",
+    "departureCode": "KE1_2AUG2026",
+    "departureStartDate": "2026-08-02",
+    "departureEndDate": "2026-08-15",
+    "originalPrice": 2702,
+    "discountedPrice": 2702,
+    "capacity": 10,
+    "occupancy": 3
+  },
+  {
+    "tourCode": "PE1",
+    "departureCode": "PE1_3AUG2026",
+    "departureStartDate": "2026-08-03",
+    "departureEndDate": "2026-08-16",
+    "originalPrice": 2818,
+    "discountedPrice": 2818,
+    "capacity": 14,
+    "occupancy": 6
+  },
+  {
+    "tourCode": "NZ1",
+    "departureCode": "NZ1_3AUG2026",
+    "departureStartDate": "2026-08-03",
+    "departureEndDate": "2026-08-16",
+    "originalPrice": 2847,
+    "discountedPrice": 2847,
+    "capacity": 11,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "TH1",
+    "departureCode": "TH1_4AUG2026",
+    "departureStartDate": "2026-08-04",
+    "departureEndDate": "2026-08-18",
+    "originalPrice": 2837,
+    "discountedPrice": 2837,
+    "capacity": 13,
+    "occupancy": 0
+  },
+  {
+    "tourCode": "IC1",
+    "departureCode": "IC1_4AUG2026",
+    "departureStartDate": "2026-08-04",
+    "departureEndDate": "2026-08-17",
+    "originalPrice": 3766,
+    "discountedPrice": 3766,
+    "capacity": 11,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "PE1",
+    "departureCode": "PE1_5AUG2026",
+    "departureStartDate": "2026-08-05",
+    "departureEndDate": "2026-08-19",
+    "originalPrice": 3624,
+    "discountedPrice": 3624,
+    "capacity": 13,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "TH1",
+    "departureCode": "TH1_5AUG2026",
+    "departureStartDate": "2026-08-05",
+    "departureEndDate": "2026-08-18",
+    "originalPrice": 2876,
+    "discountedPrice": 2876,
+    "capacity": 13,
+    "occupancy": 3
+  },
+  {
+    "tourCode": "VI1",
+    "departureCode": "VI1_6AUG2026",
+    "departureStartDate": "2026-08-06",
+    "departureEndDate": "2026-08-19",
+    "originalPrice": 3148,
+    "discountedPrice": 3148,
+    "capacity": 12,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "SA1",
+    "departureCode": "SA1_8AUG2026",
+    "departureStartDate": "2026-08-08",
+    "departureEndDate": "2026-08-21",
+    "originalPrice": 3549,
+    "discountedPrice": 3549,
+    "capacity": 14,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "PE1",
+    "departureCode": "PE1_8AUG2026",
+    "departureStartDate": "2026-08-08",
+    "departureEndDate": "2026-08-23",
+    "originalPrice": 3776,
+    "discountedPrice": 3776,
+    "capacity": 13,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "IN1",
+    "departureCode": "IN1_10AUG2026",
+    "departureStartDate": "2026-08-10",
+    "departureEndDate": "2026-08-25",
+    "originalPrice": 3747,
+    "discountedPrice": 3747,
+    "capacity": 13,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "MX1",
+    "departureCode": "MX1_11AUG2026",
+    "departureStartDate": "2026-08-11",
+    "departureEndDate": "2026-08-25",
+    "originalPrice": 2823,
+    "discountedPrice": 2823,
+    "capacity": 13,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "IC1",
+    "departureCode": "IC1_11AUG2026",
+    "departureStartDate": "2026-08-11",
+    "departureEndDate": "2026-08-25",
+    "originalPrice": 2928,
+    "discountedPrice": 2928,
+    "capacity": 10,
+    "occupancy": 3
+  },
+  {
+    "tourCode": "IN1",
+    "departureCode": "IN1_11AUG2026",
+    "departureStartDate": "2026-08-11",
+    "departureEndDate": "2026-08-24",
+    "originalPrice": 3761,
+    "discountedPrice": 3761,
+    "capacity": 12,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "GR1",
+    "departureCode": "GR1_13AUG2026",
+    "departureStartDate": "2026-08-13",
+    "departureEndDate": "2026-08-27",
+    "originalPrice": 2697,
+    "discountedPrice": 2697,
+    "capacity": 10,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "SA1",
+    "departureCode": "SA1_13AUG2026",
+    "departureStartDate": "2026-08-13",
+    "departureEndDate": "2026-08-26",
+    "originalPrice": 3460,
+    "discountedPrice": 3460,
+    "capacity": 14,
+    "occupancy": 7
+  },
+  {
+    "tourCode": "CR1",
+    "departureCode": "CR1_13AUG2026",
+    "departureStartDate": "2026-08-13",
+    "departureEndDate": "2026-08-26",
+    "originalPrice": 2568,
+    "discountedPrice": 2568,
+    "capacity": 14,
+    "occupancy": 5
+  },
+  {
+    "tourCode": "CR1",
+    "departureCode": "CR1_14AUG2026",
+    "departureStartDate": "2026-08-14",
+    "departureEndDate": "2026-08-28",
+    "originalPrice": 3056,
+    "discountedPrice": 3056,
+    "capacity": 13,
+    "occupancy": 10
+  },
+  {
+    "tourCode": "KE1",
+    "departureCode": "KE1_14AUG2026",
+    "departureStartDate": "2026-08-14",
+    "departureEndDate": "2026-08-29",
+    "originalPrice": 2970,
+    "discountedPrice": 2970,
+    "capacity": 11,
+    "occupancy": 6
+  },
+  {
+    "tourCode": "IN1",
+    "departureCode": "IN1_17AUG2026",
+    "departureStartDate": "2026-08-17",
+    "departureEndDate": "2026-09-01",
+    "originalPrice": 2653,
+    "discountedPrice": 2653,
+    "capacity": 11,
+    "occupancy": 5
+  },
+  {
+    "tourCode": "CO1",
+    "departureCode": "CO1_18AUG2026",
+    "departureStartDate": "2026-08-17",
+    "departureEndDate": "2026-08-31",
+    "originalPrice": 2785,
+    "discountedPrice": 2785,
+    "capacity": 13,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "JP2",
+    "departureCode": "JP2_18AUG2026",
+    "departureStartDate": "2026-08-18",
+    "departureEndDate": "2026-08-31",
+    "originalPrice": 3277,
+    "discountedPrice": 3277,
+    "capacity": 13,
+    "occupancy": 4
+  },
+  {
+    "tourCode": "AR1",
+    "departureCode": "AR1_18AUG2026",
+    "departureStartDate": "2026-08-18",
+    "departureEndDate": "2026-09-02",
+    "originalPrice": 3139,
+    "discountedPrice": 3139,
+    "capacity": 14,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "MX1",
+    "departureCode": "MX1_18AUG2026",
+    "departureStartDate": "2026-08-18",
+    "departureEndDate": "2026-08-31",
+    "originalPrice": 3429,
+    "discountedPrice": 3429,
+    "capacity": 11,
+    "occupancy": 7
+  },
+  {
+    "tourCode": "VI1",
+    "departureCode": "VI1_18AUG2026",
+    "departureStartDate": "2026-08-18",
+    "departureEndDate": "2026-09-02",
+    "originalPrice": 2951,
+    "discountedPrice": 2951,
+    "capacity": 10,
+    "occupancy": 1
+  },
+  {
+    "tourCode": "PE1",
+    "departureCode": "PE1_18AUG2026",
+    "departureStartDate": "2026-08-18",
+    "departureEndDate": "2026-09-01",
+    "originalPrice": 2677,
+    "discountedPrice": 2677,
+    "capacity": 13,
+    "occupancy": 1
+  },
+  {
+    "tourCode": "SA1",
+    "departureCode": "SA1_19AUG2026",
+    "departureStartDate": "2026-08-19",
+    "departureEndDate": "2026-09-02",
+    "originalPrice": 3647,
+    "discountedPrice": 3647,
+    "capacity": 12,
+    "occupancy": 1
+  },
+  {
+    "tourCode": "IC1",
+    "departureCode": "IC1_20AUG2026",
+    "departureStartDate": "2026-08-19",
+    "departureEndDate": "2026-09-03",
+    "originalPrice": 3546,
+    "discountedPrice": 3546,
+    "capacity": 12,
+    "occupancy": 3
+  },
+  {
+    "tourCode": "CR1",
+    "departureCode": "CR1_20AUG2026",
+    "departureStartDate": "2026-08-20",
+    "departureEndDate": "2026-09-02",
+    "originalPrice": 2512,
+    "discountedPrice": 2512,
+    "capacity": 10,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "GR1",
+    "departureCode": "GR1_21AUG2026",
+    "departureStartDate": "2026-08-21",
+    "departureEndDate": "2026-09-04",
+    "originalPrice": 3362,
+    "discountedPrice": 3362,
+    "capacity": 10,
+    "occupancy": 10
+  },
+  {
+    "tourCode": "IN1",
+    "departureCode": "IN1_21AUG2026",
+    "departureStartDate": "2026-08-21",
+    "departureEndDate": "2026-09-03",
+    "originalPrice": 3486,
+    "discountedPrice": 3486,
+    "capacity": 11,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "GR1",
+    "departureCode": "GR1_21AUG2026",
+    "departureStartDate": "2026-08-21",
+    "departureEndDate": "2026-09-04",
+    "originalPrice": 3150,
+    "discountedPrice": 3150,
+    "capacity": 14,
+    "occupancy": 10
+  },
+  {
+    "tourCode": "TH1",
+    "departureCode": "TH1_22AUG2026",
+    "departureStartDate": "2026-08-22",
+    "departureEndDate": "2026-09-05",
+    "originalPrice": 3132,
+    "discountedPrice": 3132,
+    "capacity": 12,
+    "occupancy": 10
+  },
+  {
+    "tourCode": "SA1",
+    "departureCode": "SA1_23AUG2026",
+    "departureStartDate": "2026-08-23",
+    "departureEndDate": "2026-09-07",
+    "originalPrice": 2904,
+    "discountedPrice": 2904,
+    "capacity": 14,
+    "occupancy": 10
+  },
+  {
+    "tourCode": "JP2",
+    "departureCode": "JP2_23AUG2026",
+    "departureStartDate": "2026-08-23",
+    "departureEndDate": "2026-09-05",
+    "originalPrice": 3785,
+    "discountedPrice": 3785,
+    "capacity": 13,
+    "occupancy": 5
+  },
+  {
+    "tourCode": "IC1",
+    "departureCode": "IC1_24AUG2026",
+    "departureStartDate": "2026-08-24",
+    "departureEndDate": "2026-09-07",
+    "originalPrice": 3676,
+    "discountedPrice": 3676,
+    "capacity": 13,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "CR1",
+    "departureCode": "CR1_26AUG2026",
+    "departureStartDate": "2026-08-25",
+    "departureEndDate": "2026-09-07",
+    "originalPrice": 3447,
+    "discountedPrice": 3447,
+    "capacity": 10,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "IC1",
+    "departureCode": "IC1_25AUG2026",
+    "departureStartDate": "2026-08-25",
+    "departureEndDate": "2026-09-07",
+    "originalPrice": 3330,
+    "discountedPrice": 3330,
+    "capacity": 10,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "SA1",
+    "departureCode": "SA1_26AUG2026",
+    "departureStartDate": "2026-08-26",
+    "departureEndDate": "2026-09-08",
+    "originalPrice": 3303,
+    "discountedPrice": 3303,
+    "capacity": 12,
+    "occupancy": 5
+  },
+  {
+    "tourCode": "PE1",
+    "departureCode": "PE1_26AUG2026",
+    "departureStartDate": "2026-08-26",
+    "departureEndDate": "2026-09-10",
+    "originalPrice": 3777,
+    "discountedPrice": 3777,
+    "capacity": 10,
+    "occupancy": 0
+  },
+  {
+    "tourCode": "IN1",
+    "departureCode": "IN1_27AUG2026",
+    "departureStartDate": "2026-08-27",
+    "departureEndDate": "2026-09-11",
+    "originalPrice": 2871,
+    "discountedPrice": 2871,
+    "capacity": 13,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "SA1",
+    "departureCode": "SA1_27AUG2026",
+    "departureStartDate": "2026-08-27",
+    "departureEndDate": "2026-09-11",
+    "originalPrice": 2525,
+    "discountedPrice": 2525,
+    "capacity": 12,
+    "occupancy": 0
+  },
+  {
+    "tourCode": "PE1",
+    "departureCode": "PE1_28AUG2026",
+    "departureStartDate": "2026-08-28",
+    "departureEndDate": "2026-09-10",
+    "originalPrice": 3006,
+    "discountedPrice": 3006,
+    "capacity": 10,
+    "occupancy": 5
+  },
+  {
+    "tourCode": "KE1",
+    "departureCode": "KE1_30AUG2026",
+    "departureStartDate": "2026-08-29",
+    "departureEndDate": "2026-09-12",
+    "originalPrice": 3465,
+    "discountedPrice": 3465,
+    "capacity": 14,
+    "occupancy": 7
+  },
+  {
+    "tourCode": "NZ1",
+    "departureCode": "NZ1_29AUG2026",
+    "departureStartDate": "2026-08-29",
+    "departureEndDate": "2026-09-13",
+    "originalPrice": 2707,
+    "discountedPrice": 2707,
+    "capacity": 12,
+    "occupancy": 10
+  },
+  {
+    "tourCode": "GR1",
+    "departureCode": "GR1_30AUG2026",
+    "departureStartDate": "2026-08-30",
+    "departureEndDate": "2026-09-13",
+    "originalPrice": 2894,
+    "discountedPrice": 2894,
+    "capacity": 10,
+    "occupancy": 6
+  },
+  {
+    "tourCode": "EG1",
+    "departureCode": "EG1_31AUG2026",
+    "departureStartDate": "2026-08-31",
+    "departureEndDate": "2026-09-13",
+    "originalPrice": 3065,
+    "discountedPrice": 3065,
+    "capacity": 10,
+    "occupancy": 10
+  },
+  {
+    "tourCode": "GR1",
+    "departureCode": "GR1_31AUG2026",
+    "departureStartDate": "2026-08-31",
+    "departureEndDate": "2026-09-15",
+    "originalPrice": 2548,
+    "discountedPrice": 2548,
+    "capacity": 13,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "JP2",
+    "departureCode": "JP2_31AUG2026",
+    "departureStartDate": "2026-08-31",
+    "departureEndDate": "2026-09-13",
+    "originalPrice": 3636,
+    "discountedPrice": 3636,
+    "capacity": 10,
+    "occupancy": 7
+  },
+  {
+    "tourCode": "GR1",
+    "departureCode": "GR1_1SEP2026",
+    "departureStartDate": "2026-09-01",
+    "departureEndDate": "2026-09-15",
+    "originalPrice": 2666,
+    "discountedPrice": 2666,
+    "capacity": 14,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "NZ1",
+    "departureCode": "NZ1_2SEP2026",
+    "departureStartDate": "2026-09-02",
+    "departureEndDate": "2026-09-16",
+    "originalPrice": 3611,
+    "discountedPrice": 3611,
+    "capacity": 14,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "SA1",
+    "departureCode": "SA1_2SEP2026",
+    "departureStartDate": "2026-09-02",
+    "departureEndDate": "2026-09-15",
+    "originalPrice": 3409,
+    "discountedPrice": 3409,
+    "capacity": 13,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "TH1",
+    "departureCode": "TH1_3SEP2026",
+    "departureStartDate": "2026-09-03",
+    "departureEndDate": "2026-09-16",
+    "originalPrice": 3131,
+    "discountedPrice": 3131,
+    "capacity": 13,
+    "occupancy": 1
+  },
+  {
+    "tourCode": "TH1",
+    "departureCode": "TH1_3SEP2026",
+    "departureStartDate": "2026-09-03",
+    "departureEndDate": "2026-09-18",
+    "originalPrice": 3484,
+    "discountedPrice": 3484,
+    "capacity": 10,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "MX1",
+    "departureCode": "MX1_3SEP2026",
+    "departureStartDate": "2026-09-03",
+    "departureEndDate": "2026-09-17",
+    "originalPrice": 3663,
+    "discountedPrice": 3663,
+    "capacity": 12,
+    "occupancy": 5
+  },
+  {
+    "tourCode": "VI1",
+    "departureCode": "VI1_3SEP2026",
+    "departureStartDate": "2026-09-03",
+    "departureEndDate": "2026-09-17",
+    "originalPrice": 3681,
+    "discountedPrice": 3681,
+    "capacity": 13,
+    "occupancy": 4
+  },
+  {
+    "tourCode": "KE1",
+    "departureCode": "KE1_4SEP2026",
+    "departureStartDate": "2026-09-04",
+    "departureEndDate": "2026-09-18",
+    "originalPrice": 3034,
+    "discountedPrice": 3034,
+    "capacity": 13,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "CO1",
+    "departureCode": "CO1_4SEP2026",
+    "departureStartDate": "2026-09-04",
+    "departureEndDate": "2026-09-19",
+    "originalPrice": 3467,
+    "discountedPrice": 3467,
+    "capacity": 12,
+    "occupancy": 0
+  },
+  {
+    "tourCode": "AR1",
+    "departureCode": "AR1_4SEP2026",
+    "departureStartDate": "2026-09-04",
+    "departureEndDate": "2026-09-19",
+    "originalPrice": 2562,
+    "discountedPrice": 2562,
+    "capacity": 10,
+    "occupancy": 4
+  },
+  {
+    "tourCode": "IN1",
+    "departureCode": "IN1_5SEP2026",
+    "departureStartDate": "2026-09-05",
+    "departureEndDate": "2026-09-18",
+    "originalPrice": 2623,
+    "discountedPrice": 2623,
+    "capacity": 11,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "PE1",
+    "departureCode": "PE1_5SEP2026",
+    "departureStartDate": "2026-09-05",
+    "departureEndDate": "2026-09-19",
+    "originalPrice": 3555,
+    "discountedPrice": 3555,
+    "capacity": 12,
+    "occupancy": 3
+  },
+  {
+    "tourCode": "PE1",
+    "departureCode": "PE1_6SEP2026",
+    "departureStartDate": "2026-09-06",
+    "departureEndDate": "2026-09-21",
+    "originalPrice": 3318,
+    "discountedPrice": 3318,
+    "capacity": 14,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "AR1",
+    "departureCode": "AR1_6SEP2026",
+    "departureStartDate": "2026-09-06",
+    "departureEndDate": "2026-09-19",
+    "originalPrice": 2586,
+    "discountedPrice": 2586,
+    "capacity": 14,
+    "occupancy": 1
+  },
+  {
+    "tourCode": "NZ1",
+    "departureCode": "NZ1_7SEP2026",
+    "departureStartDate": "2026-09-07",
+    "departureEndDate": "2026-09-21",
+    "originalPrice": 2937,
+    "discountedPrice": 2937,
+    "capacity": 12,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "VI1",
+    "departureCode": "VI1_7SEP2026",
+    "departureStartDate": "2026-09-07",
+    "departureEndDate": "2026-09-22",
+    "originalPrice": 3674,
+    "discountedPrice": 3674,
+    "capacity": 12,
+    "occupancy": 0
+  },
+  {
+    "tourCode": "MX1",
+    "departureCode": "MX1_10SEP2026",
+    "departureStartDate": "2026-09-10",
+    "departureEndDate": "2026-09-23",
+    "originalPrice": 3413,
+    "discountedPrice": 3413,
+    "capacity": 12,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "CR1",
+    "departureCode": "CR1_10SEP2026",
+    "departureStartDate": "2026-09-10",
+    "departureEndDate": "2026-09-25",
+    "originalPrice": 2590,
+    "discountedPrice": 2590,
+    "capacity": 13,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "AR1",
+    "departureCode": "AR1_10SEP2026",
+    "departureStartDate": "2026-09-10",
+    "departureEndDate": "2026-09-24",
+    "originalPrice": 3191,
+    "discountedPrice": 3191,
+    "capacity": 14,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "AR1",
+    "departureCode": "AR1_10SEP2026",
+    "departureStartDate": "2026-09-10",
+    "departureEndDate": "2026-09-24",
+    "originalPrice": 2990,
+    "discountedPrice": 2990,
+    "capacity": 12,
+    "occupancy": 4
+  },
+  {
+    "tourCode": "CO1",
+    "departureCode": "CO1_10SEP2026",
+    "departureStartDate": "2026-09-10",
+    "departureEndDate": "2026-09-24",
+    "originalPrice": 3609,
+    "discountedPrice": 3609,
+    "capacity": 13,
+    "occupancy": 11
+  },
+  {
+    "tourCode": "JP2",
+    "departureCode": "JP2_11SEP2026",
+    "departureStartDate": "2026-09-11",
+    "departureEndDate": "2026-09-24",
+    "originalPrice": 3765,
+    "discountedPrice": 3765,
+    "capacity": 13,
+    "occupancy": 3
+  },
+  {
+    "tourCode": "EG1",
+    "departureCode": "EG1_12SEP2026",
+    "departureStartDate": "2026-09-12",
+    "departureEndDate": "2026-09-25",
+    "originalPrice": 2615,
+    "discountedPrice": 2615,
+    "capacity": 12,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "CR1",
+    "departureCode": "CR1_12SEP2026",
+    "departureStartDate": "2026-09-12",
+    "departureEndDate": "2026-09-27",
+    "originalPrice": 3697,
+    "discountedPrice": 3697,
+    "capacity": 11,
+    "occupancy": 5
+  },
+  {
+    "tourCode": "SA1",
+    "departureCode": "SA1_12SEP2026",
+    "departureStartDate": "2026-09-12",
+    "departureEndDate": "2026-09-27",
+    "originalPrice": 3782,
+    "discountedPrice": 3782,
+    "capacity": 10,
+    "occupancy": 0
+  },
+  {
+    "tourCode": "IC1",
+    "departureCode": "IC1_12SEP2026",
+    "departureStartDate": "2026-09-12",
+    "departureEndDate": "2026-09-26",
+    "originalPrice": 2577,
+    "discountedPrice": 2577,
+    "capacity": 14,
+    "occupancy": 10
+  },
+  {
+    "tourCode": "JP2",
+    "departureCode": "JP2_13SEP2026",
+    "departureStartDate": "2026-09-13",
+    "departureEndDate": "2026-09-28",
+    "originalPrice": 3013,
+    "discountedPrice": 3013,
+    "capacity": 12,
+    "occupancy": 7
+  },
+  {
+    "tourCode": "NZ1",
+    "departureCode": "NZ1_14SEP2026",
+    "departureStartDate": "2026-09-14",
+    "departureEndDate": "2026-09-29",
+    "originalPrice": 3106,
+    "discountedPrice": 3106,
+    "capacity": 13,
+    "occupancy": 7
+  },
+  {
+    "tourCode": "GR1",
+    "departureCode": "GR1_16SEP2026",
+    "departureStartDate": "2026-09-16",
+    "departureEndDate": "2026-09-29",
+    "originalPrice": 3609,
+    "discountedPrice": 3609,
+    "capacity": 12,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "KE1",
+    "departureCode": "KE1_17SEP2026",
+    "departureStartDate": "2026-09-17",
+    "departureEndDate": "2026-10-01",
+    "originalPrice": 3719,
+    "discountedPrice": 3719,
+    "capacity": 12,
+    "occupancy": 10
+  },
+  {
+    "tourCode": "IN1",
+    "departureCode": "IN1_18SEP2026",
+    "departureStartDate": "2026-09-18",
+    "departureEndDate": "2026-10-03",
+    "originalPrice": 3229,
+    "discountedPrice": 3229,
+    "capacity": 12,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "PE1",
+    "departureCode": "PE1_19SEP2026",
+    "departureStartDate": "2026-09-19",
+    "departureEndDate": "2026-10-02",
+    "originalPrice": 3000,
+    "discountedPrice": 3000,
+    "capacity": 10,
+    "occupancy": 10
+  },
+  {
+    "tourCode": "VI1",
+    "departureCode": "VI1_19SEP2026",
+    "departureStartDate": "2026-09-19",
+    "departureEndDate": "2026-10-02",
+    "originalPrice": 3704,
+    "discountedPrice": 3704,
+    "capacity": 12,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "JP2",
+    "departureCode": "JP2_21SEP2026",
+    "departureStartDate": "2026-09-21",
+    "departureEndDate": "2026-10-06",
+    "originalPrice": 2561,
+    "discountedPrice": 2561,
+    "capacity": 10,
+    "occupancy": 5
+  },
+  {
+    "tourCode": "TH1",
+    "departureCode": "TH1_21SEP2026",
+    "departureStartDate": "2026-09-21",
+    "departureEndDate": "2026-10-06",
+    "originalPrice": 3254,
+    "discountedPrice": 3254,
+    "capacity": 14,
+    "occupancy": 10
+  },
+  {
+    "tourCode": "IN1",
+    "departureCode": "IN1_22SEP2026",
+    "departureStartDate": "2026-09-22",
+    "departureEndDate": "2026-10-07",
+    "originalPrice": 3282,
+    "discountedPrice": 3282,
+    "capacity": 14,
+    "occupancy": 9
+  },
+  {
+    "tourCode": "NZ1",
+    "departureCode": "NZ1_23SEP2026",
+    "departureStartDate": "2026-09-23",
+    "departureEndDate": "2026-10-08",
+    "originalPrice": 3143,
+    "discountedPrice": 3143,
+    "capacity": 11,
+    "occupancy": 2
+  },
+  {
+    "tourCode": "CO1",
+    "departureCode": "CO1_23SEP2026",
+    "departureStartDate": "2026-09-23",
+    "departureEndDate": "2026-10-07",
+    "originalPrice": 3052,
+    "discountedPrice": 3052,
+    "capacity": 11,
+    "occupancy": 5
+  },
+  {
+    "tourCode": "TH1",
+    "departureCode": "TH1_23SEP2026",
+    "departureStartDate": "2026-09-23",
+    "departureEndDate": "2026-10-08",
+    "originalPrice": 3551,
+    "discountedPrice": 3551,
+    "capacity": 11,
+    "occupancy": 6
+  },
+  {
+    "tourCode": "MX1",
+    "departureCode": "MX1_24SEP2026",
+    "departureStartDate": "2026-09-24",
+    "departureEndDate": "2026-10-08",
+    "originalPrice": 3737,
+    "discountedPrice": 3737,
+    "capacity": 10,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "TH1",
+    "departureCode": "TH1_24SEP2026",
+    "departureStartDate": "2026-09-24",
+    "departureEndDate": "2026-10-08",
+    "originalPrice": 3546,
+    "discountedPrice": 3546,
+    "capacity": 13,
+    "occupancy": 8
+  },
+  {
+    "tourCode": "AR1",
+    "departureCode": "AR1_24SEP2026",
+    "departureStartDate": "2026-09-24",
+    "departureEndDate": "2026-10-09",
+    "originalPrice": 3044,
+    "discountedPrice": 3044,
+    "capacity": 13,
+    "occupancy": 3
+  },
+  {
+    "tourCode": "KE1",
+    "departureCode": "KE1_25SEP2026",
+    "departureStartDate": "2026-09-25",
+    "departureEndDate": "2026-10-10",
+    "originalPrice": 3409,
+    "discountedPrice": 3409,
+    "capacity": 10,
+    "occupancy": 5
+  },
+  {
+    "tourCode": "MX1",
+    "departureCode": "MX1_26SEP2026",
+    "departureStartDate": "2026-09-25",
+    "departureEndDate": "2026-10-09",
+    "originalPrice": 3410,
+    "discountedPrice": 3410,
+    "capacity": 14,
+    "occupancy": 3
+  },
+  {
+    "tourCode": "IN1",
+    "departureCode": "IN1_25SEP2026",
+    "departureStartDate": "2026-09-25",
+    "departureEndDate": "2026-10-08",
+    "originalPrice": 3640,
+    "discountedPrice": 3640,
+    "capacity": 10,
+    "occupancy": 7
+  },
+  {
+    "tourCode": "CO1",
+    "departureCode": "CO1_25SEP2026",
+    "departureStartDate": "2026-09-25",
+    "departureEndDate": "2026-10-10",
+    "originalPrice": 3261,
+    "discountedPrice": 3261,
+    "capacity": 13,
+    "occupancy": 0
+  },
+  {
+    "tourCode": "SA1",
+    "departureCode": "SA1_26SEP2026",
+    "departureStartDate": "2026-09-26",
+    "departureEndDate": "2026-10-10",
+    "originalPrice": 3226,
+    "discountedPrice": 3226,
+    "capacity": 11,
+    "occupancy": 1
+  },
+  {
+    "tourCode": "CO1",
+    "departureCode": "CO1_30SEP2026",
+    "departureStartDate": "2026-09-30",
+    "departureEndDate": "2026-10-14",
+    "originalPrice": 3350,
+    "discountedPrice": 3350,
+    "capacity": 13,
+    "occupancy": 1
+  }
+]
