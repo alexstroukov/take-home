@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "start": "tsx applyDiscounts.ts",
+    "start": "tsx index.ts",
     "test": "vitest run",
     "test:watch": "vitest"
   },
