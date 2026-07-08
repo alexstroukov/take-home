@@ -32,11 +32,10 @@
   applyDiscountToDecimalPrice("999.00", "7"); // 92907 cents
   ```
 
-- If a percentage calculation produces a fractional minor unit, the result is rounded to the nearest minor unit. For example, `999` cents with `7%` off becomes `929` cents rather than `929.07`.
-- If no discount rule matches, the existing `discountedPrice` is preserved rather than replaced with non discounted price.
+- If a percentage calculation produces a decimal minor unit, the result is rounded to the nearest minor unit. For example, `999` cents with `7%` off becomes `929` cents rather than `929.07`.
 - If a discount rule matches but would produce a higher price than the existing `discountedPrice`, the existing lower `discountedPrice` is preserved so the customer-facing price does not get worse.
 - Duplicate departure codes in the sample data are treated as unintentional data noise.
-- I considered making eligibleDepartureCodes bypass the occupancy / daysBeforeDepartureToApplyDiscount because presumably eligibleDepartureCodes is a way to provide targeted discounts to specific departures and should just work. But decided not to because the wording in the readme explicitly called out `when all conditions are met.
+- I considered making eligibleDepartureCodes bypass the occupancy / daysBeforeDepartureToApplyDiscount because presumably eligibleDepartureCodes is a way to provide targeted discounts to specific departures and should just work. But decided not to because the wording in the readme explicitly called out `when all conditions are met`.
 
 ## Implementation
 
